@@ -26,6 +26,7 @@ namespace GUI
             txtUserpwd.Clear();
             txtUsername.Focus();
         }
+
         private void butLogin_Click(object sender, EventArgs e)
         {
             string username = txtUsername.Text;
@@ -52,7 +53,7 @@ namespace GUI
                 else
                 {
                     var f = new fManager(id);
-                    f.ShowDialog(); 
+                    f.ShowDialog();
                 }
                 this.resetTextboxs();
                 this.Show();
@@ -89,6 +90,12 @@ namespace GUI
             txtUserpwd.PlaceholderText = string.IsNullOrEmpty(txtUserpwd.Text)
                 ? "Nhập mật khẩu"
                 : "";
+        }
+
+        private void chkShowPassword_CheckedChanged(object sender, EventArgs e)
+        {
+            txtUserpwd.UseSystemPasswordChar = !chkShowPassword.Checked;
+            txtUserpwd.PasswordChar = '\0';
         }
     }
 }

@@ -67,9 +67,9 @@ namespace GUI.UserControls
             this.butTraTre.BackColor = System.Drawing.Color.Transparent;
             this.butTraTre.BorderColor = System.Drawing.Color.Transparent;
             this.butTraTre.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
-            this.butTraTre.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTraTre.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butTraTre.CheckedState.FillColor = System.Drawing.Color.Transparent;
-            this.butTraTre.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTraTre.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butTraTre.CustomBorderColor = System.Drawing.Color.Transparent;
             this.butTraTre.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butTraTre.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -78,7 +78,7 @@ namespace GUI.UserControls
             this.butTraTre.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butTraTre.Dock = System.Windows.Forms.DockStyle.Left;
             this.butTraTre.FillColor = System.Drawing.Color.Transparent;
-            this.butTraTre.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.butTraTre.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold);
             this.butTraTre.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.butTraTre.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.butTraTre.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
@@ -96,9 +96,9 @@ namespace GUI.UserControls
             this.butTheLoai.BorderColor = System.Drawing.Color.Transparent;
             this.butTheLoai.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
             this.butTheLoai.Checked = true;
-            this.butTheLoai.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTheLoai.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butTheLoai.CheckedState.FillColor = System.Drawing.Color.Transparent;
-            this.butTheLoai.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTheLoai.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butTheLoai.CustomBorderColor = System.Drawing.Color.Transparent;
             this.butTheLoai.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butTheLoai.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -107,7 +107,7 @@ namespace GUI.UserControls
             this.butTheLoai.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butTheLoai.Dock = System.Windows.Forms.DockStyle.Left;
             this.butTheLoai.FillColor = System.Drawing.Color.Transparent;
-            this.butTheLoai.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.butTheLoai.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold);
             this.butTheLoai.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.butTheLoai.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.butTheLoai.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));

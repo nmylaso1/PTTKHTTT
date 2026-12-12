@@ -62,15 +62,15 @@ namespace GUI
             // 
             // siticoneGradientPanel1
             // 
-            this.siticoneGradientPanel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.siticoneGradientPanel1.BackColor = System.Drawing.Color.White;
             this.siticoneGradientPanel1.Controls.Add(this.butManager);
             this.siticoneGradientPanel1.Controls.Add(this.butTraCuu);
             this.siticoneGradientPanel1.Controls.Add(this.butTTTK);
-            this.siticoneGradientPanel1.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
+            this.siticoneGradientPanel1.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(224)))), ((int)(((byte)(230)))));
             this.siticoneGradientPanel1.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 1);
             this.siticoneGradientPanel1.Dock = System.Windows.Forms.DockStyle.Top;
-            this.siticoneGradientPanel1.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
-            this.siticoneGradientPanel1.FillColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.siticoneGradientPanel1.FillColor = System.Drawing.Color.White;
+            this.siticoneGradientPanel1.FillColor2 = System.Drawing.Color.White;
             this.siticoneGradientPanel1.Location = new System.Drawing.Point(0, 71);
             this.siticoneGradientPanel1.Name = "siticoneGradientPanel1";
             this.siticoneGradientPanel1.Padding = new System.Windows.Forms.Padding(20, 0, 20, 0);
@@ -80,16 +80,16 @@ namespace GUI
             // butManager
             // 
             this.butManager.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.butManager.BorderRadius = 8;
+            this.butManager.BorderRadius = 4;
             this.butManager.Cursor = System.Windows.Forms.Cursors.Hand;
             this.butManager.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
             this.butManager.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.butManager.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
             this.butManager.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butManager.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
-            this.butManager.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.butManager.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
+            this.butManager.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
             this.butManager.ForeColor = System.Drawing.Color.White;
-            this.butManager.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(110)))), ((int)(((byte)(253)))));
+            this.butManager.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(95)))), ((int)(((byte)(170)))));
             this.butManager.Image = global::GUI.Properties.Resources.white_key_icon1;
             this.butManager.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.butManager.ImageOffset = new System.Drawing.Point(6, 0);
@@ -108,9 +108,9 @@ namespace GUI
             this.butTraCuu.BorderColor = System.Drawing.Color.Transparent;
             this.butTraCuu.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
             this.butTraCuu.CheckedState.BorderColor = System.Drawing.Color.Transparent;
-            this.butTraCuu.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTraCuu.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butTraCuu.CheckedState.FillColor = System.Drawing.Color.Transparent;
-            this.butTraCuu.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTraCuu.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butTraCuu.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butTraCuu.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
             this.butTraCuu.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
@@ -118,7 +118,7 @@ namespace GUI
             this.butTraCuu.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butTraCuu.Dock = System.Windows.Forms.DockStyle.Left;
             this.butTraCuu.FillColor = System.Drawing.Color.Transparent;
-            this.butTraCuu.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.butTraCuu.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.butTraCuu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.butTraCuu.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.butTraCuu.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
@@ -136,9 +136,9 @@ namespace GUI
             this.butTTTK.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
             this.butTTTK.Checked = true;
             this.butTTTK.CheckedState.BorderColor = System.Drawing.Color.Transparent;
-            this.butTTTK.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTTTK.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butTTTK.CheckedState.FillColor = System.Drawing.Color.Transparent;
-            this.butTTTK.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTTTK.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butTTTK.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butTTTK.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
             this.butTTTK.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
@@ -146,7 +146,7 @@ namespace GUI
             this.butTTTK.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butTTTK.Dock = System.Windows.Forms.DockStyle.Left;
             this.butTTTK.FillColor = System.Drawing.Color.Transparent;
-            this.butTTTK.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.butTTTK.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.butTTTK.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.butTTTK.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.butTTTK.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
@@ -182,7 +182,7 @@ namespace GUI
             this.siticoneControlBox1.ControlBoxType = Siticone.Desktop.UI.WinForms.Enums.ControlBoxType.MinimizeBox;
             this.siticoneControlBox1.FillColor = System.Drawing.Color.Transparent;
             this.siticoneControlBox1.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.siticoneControlBox1.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.siticoneControlBox1.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(95)))), ((int)(((byte)(170)))));
             this.siticoneControlBox1.IconColor = System.Drawing.Color.White;
             this.siticoneControlBox1.Location = new System.Drawing.Point(1220, 0);
             this.siticoneControlBox1.Margin = new System.Windows.Forms.Padding(4, 2, 4, 2);
@@ -208,7 +208,7 @@ namespace GUI
             // 
             this.label2.AutoSize = true;
             this.label2.BackColor = System.Drawing.Color.Transparent;
-            this.label2.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 17F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.White;
             this.label2.Location = new System.Drawing.Point(205, 17);
             this.label2.Name = "label2";
@@ -220,8 +220,8 @@ namespace GUI
             // 
             this.lblSubTitleTop.AutoSize = true;
             this.lblSubTitleTop.BackColor = System.Drawing.Color.Transparent;
-            this.lblSubTitleTop.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblSubTitleTop.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(191)))), ((int)(((byte)(219)))), ((int)(((byte)(254)))));
+            this.lblSubTitleTop.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblSubTitleTop.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(215)))), ((int)(((byte)(228)))), ((int)(((byte)(248)))));
             this.lblSubTitleTop.Location = new System.Drawing.Point(207, 55);
             this.lblSubTitleTop.Name = "lblSubTitleTop";
             this.lblSubTitleTop.Size = new System.Drawing.Size(296, 21);
@@ -230,16 +230,16 @@ namespace GUI
             // 
             // topPanel
             // 
-            this.topPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(10)))), ((int)(((byte)(36)))), ((int)(((byte)(82)))));
+            this.topPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.topPanel.Controls.Add(this.lblSubTitleTop);
             this.topPanel.Controls.Add(this.siticonePictureBox1);
             this.topPanel.Controls.Add(this.label2);
             this.topPanel.Controls.Add(this.exitControlBox);
             this.topPanel.Controls.Add(this.siticoneControlBox1);
-            this.topPanel.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(10)))), ((int)(((byte)(36)))), ((int)(((byte)(82)))));
+            this.topPanel.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.topPanel.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 1);
             this.topPanel.Dock = System.Windows.Forms.DockStyle.Top;
-            this.topPanel.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(10)))), ((int)(((byte)(36)))), ((int)(((byte)(82)))));
+            this.topPanel.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.topPanel.ForeColor = System.Drawing.Color.DimGray;
             this.topPanel.Location = new System.Drawing.Point(0, 0);
             this.topPanel.Margin = new System.Windows.Forms.Padding(4, 2, 4, 2);

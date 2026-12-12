@@ -67,9 +67,9 @@ namespace GUI.UserControls
             this.butNhomND.BackColor = System.Drawing.Color.Transparent;
             this.butNhomND.BorderColor = System.Drawing.Color.Transparent;
             this.butNhomND.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
-            this.butNhomND.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butNhomND.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butNhomND.CheckedState.FillColor = System.Drawing.Color.Transparent;
-            this.butNhomND.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butNhomND.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butNhomND.CustomBorderColor = System.Drawing.Color.Transparent;
             this.butNhomND.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butNhomND.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -78,7 +78,7 @@ namespace GUI.UserControls
             this.butNhomND.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butNhomND.Dock = System.Windows.Forms.DockStyle.Left;
             this.butNhomND.FillColor = System.Drawing.Color.Transparent;
-            this.butNhomND.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.butNhomND.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold);
             this.butNhomND.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.butNhomND.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.butNhomND.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
@@ -96,9 +96,9 @@ namespace GUI.UserControls
             this.butNguoiDung.BorderColor = System.Drawing.Color.Transparent;
             this.butNguoiDung.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
             this.butNguoiDung.Checked = true;
-            this.butNguoiDung.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butNguoiDung.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butNguoiDung.CheckedState.FillColor = System.Drawing.Color.Transparent;
-            this.butNguoiDung.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butNguoiDung.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butNguoiDung.CustomBorderColor = System.Drawing.Color.Transparent;
             this.butNguoiDung.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butNguoiDung.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -107,7 +107,7 @@ namespace GUI.UserControls
             this.butNguoiDung.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butNguoiDung.Dock = System.Windows.Forms.DockStyle.Left;
             this.butNguoiDung.FillColor = System.Drawing.Color.Transparent;
-            this.butNguoiDung.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.butNguoiDung.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold);
             this.butNguoiDung.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.butNguoiDung.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.butNguoiDung.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));

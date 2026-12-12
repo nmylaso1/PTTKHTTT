@@ -106,13 +106,13 @@ namespace GUI.UserControls
                     var itemPanel = new Siticone.Desktop.UI.WinForms.SiticonePanel
                     {
                         Width = itemWidth,
-                        Height = 52,
-                        BorderRadius = 8,
-                        BorderColor = Color.FromArgb(226, 232, 240),
+                        Height = 42,
+                        BorderRadius = 4,
+                        BorderColor = Color.FromArgb(215, 220, 228),
                         BorderThickness = 1,
-                        FillColor = Color.FromArgb(248, 250, 252),
-                        Margin = new Padding(0, 0, (cols > 1 ? 10 : 0), 10),
-                        Padding = new Padding(0, 0, 12, 0)
+                        FillColor = Color.WhiteSmoke,
+                        Margin = new Padding(0, 0, (cols > 1 ? 10 : 0), 6),
+                        Padding = new Padding(0, 0, 10, 0)
                     };
 
                     // Vach mau xanh accent ben trai
@@ -120,18 +120,18 @@ namespace GUI.UserControls
                     {
                         Width = 4,
                         Dock = DockStyle.Left,
-                        FillColor = Color.FromArgb(21, 101, 192),
-                        BorderRadius = 2
+                        FillColor = Color.FromArgb(42, 75, 141),
+                        BorderRadius = 1
                     };
 
                     // Tag badge "Khả dụng" ben phai
                     var lblBadge = new Label
                     {
                         Text = "Khả dụng",
-                        Font = new Font("Segoe UI", 8F, FontStyle.Bold),
+                        Font = new Font("Microsoft Sans Serif", 8F, FontStyle.Bold),
                         ForeColor = Color.FromArgb(5, 150, 105),
                         BackColor = Color.FromArgb(236, 253, 245),
-                        Size = new Size(68, 24),
+                        Size = new Size(68, 22),
                         Dock = DockStyle.Right,
                         TextAlign = ContentAlignment.MiddleCenter
                     };
@@ -141,7 +141,7 @@ namespace GUI.UserControls
                     {
                         Dock = DockStyle.Right,
                         Width = 76,
-                        Padding = new Padding(0, 14, 0, 14)
+                        Padding = new Padding(0, 10, 0, 10)
                     };
                     pnlBadgeWrap.Controls.Add(lblBadge);
 
@@ -149,11 +149,11 @@ namespace GUI.UserControls
                     var lblTitle = new Label
                     {
                         Text = cn.TenManHinh,
-                        Font = new Font("Segoe UI", 9.5F, FontStyle.Bold),
+                        Font = new Font("Microsoft Sans Serif", 9.5F, FontStyle.Bold),
                         ForeColor = Color.FromArgb(30, 41, 59),
                         Dock = DockStyle.Fill,
                         TextAlign = ContentAlignment.MiddleLeft,
-                        Padding = new Padding(12, 0, 0, 0)
+                        Padding = new Padding(10, 0, 0, 0)
                     };
 
                     itemPanel.Controls.Add(lblTitle);
@@ -168,8 +168,8 @@ namespace GUI.UserControls
                     };
                     Action onLeave = () =>
                     {
-                        itemPanel.FillColor = Color.FromArgb(248, 250, 252);
-                        itemPanel.BorderColor = Color.FromArgb(226, 232, 240);
+                        itemPanel.FillColor = Color.WhiteSmoke;
+                        itemPanel.BorderColor = Color.FromArgb(215, 220, 228);
                     };
 
                     itemPanel.MouseEnter += (s, e) => onEnter();
@@ -192,7 +192,7 @@ namespace GUI.UserControls
             foreach (Control c in flowPermissions.Controls)
             {
                 c.Width = itemWidth;
-                c.Margin = new Padding(0, 0, (cols > 1 ? 10 : 0), 10);
+                c.Margin = new Padding(0, 0, (cols > 1 ? 10 : 0), 6);
             }
         }
     }

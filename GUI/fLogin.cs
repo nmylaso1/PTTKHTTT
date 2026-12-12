@@ -1,6 +1,7 @@
 using BUS;
 using DTO;
 using GUI;
+using Siticone.Desktop.UI.WinForms;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -15,9 +16,63 @@ namespace GUI
 {
     public partial class fLogin : Form
     {
+        private const string UsernamePlaceholder = "Nhập tên đăng nhập hoặc mã độc giả";
+        private const string PasswordPlaceholder = "Nhập mật khẩu";
+        private bool isFormShown = false;
+
         public fLogin()
         {
             InitializeComponent();
+            this.Shown += (s, e) => isFormShown = true;
+            AttachPlaceholderEvents(txtUsername, UsernamePlaceholder);
+            AttachPlaceholderEvents(txtUserpwd, PasswordPlaceholder);
+        }
+
+        private void AttachPlaceholderEvents(SiticoneTextBox box, string placeholder)
+        {
+            box.MouseDown += (s, e) => HidePlaceholder(box);
+            box.Enter += (s, e) =>
+            {
+                if (isFormShown) HidePlaceholder(box);
+            };
+            box.Leave += (s, e) => RestorePlaceholderIfEmpty(box, placeholder);
+        }
+
+        private void HidePlaceholder(SiticoneTextBox box)
+        {
+            if (box.PlaceholderText != "")
+            {
+                box.PlaceholderText = "";
+                box.Invalidate(true);
+                box.Update();
+            }
+        }
+
+        private void RestorePlaceholderIfEmpty(SiticoneTextBox box, string placeholder)
+        {
+            if (string.IsNullOrEmpty(box.Text) && box.PlaceholderText != placeholder)
+            {
+                box.PlaceholderText = placeholder;
+                box.Invalidate(true);
+                box.Update();
+            }
+        }
+
+        private void HandleTextChangedPlaceholder(SiticoneTextBox box, string placeholder)
+        {
+            if (!string.IsNullOrEmpty(box.Text))
+            {
+                box.PlaceholderText = "";
+            }
+            else if (!box.Focused)
+            {
+                box.PlaceholderText = placeholder;
+            }
+            if (box.Text.Length <= 1)
+            {
+                box.Invalidate(true);
+                box.Update();
+            }
         }
 
         private void resetTextboxs()
@@ -78,18 +133,12 @@ namespace GUI
 
         private void txtUsername_TextChanged(object sender, EventArgs e)
         {
-            // Ẩn placeholder khi đang gõ, hiện lại khi xoá hết
-            txtUsername.PlaceholderText = string.IsNullOrEmpty(txtUsername.Text)
-                ? "Nhập tên đăng nhập hoặc mã độc giả"
-                : "";
+            HandleTextChangedPlaceholder(txtUsername, UsernamePlaceholder);
         }
 
         private void txtUserpwd_TextChanged(object sender, EventArgs e)
         {
-            // Ẩn placeholder khi đang gõ, hiện lại khi xoá hết
-            txtUserpwd.PlaceholderText = string.IsNullOrEmpty(txtUserpwd.Text)
-                ? "Nhập mật khẩu"
-                : "";
+            HandleTextChangedPlaceholder(txtUserpwd, PasswordPlaceholder);
         }
 
         private void chkShowPassword_CheckedChanged(object sender, EventArgs e)

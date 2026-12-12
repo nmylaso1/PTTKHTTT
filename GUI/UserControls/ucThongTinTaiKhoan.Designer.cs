@@ -101,11 +101,11 @@ namespace GUI.UserControls
             // parentPanel
             // 
             this.parentPanel.AutoScroll = true;
-            this.parentPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.parentPanel.BackColor = System.Drawing.Color.WhiteSmoke;
             this.parentPanel.Controls.Add(this.botPanel);
             this.parentPanel.Controls.Add(this.topPanel);
             this.parentPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.parentPanel.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.parentPanel.FillColor = System.Drawing.Color.WhiteSmoke;
             this.parentPanel.Location = new System.Drawing.Point(0, 0);
             this.parentPanel.Margin = new System.Windows.Forms.Padding(0);
             this.parentPanel.Name = "parentPanel";
@@ -118,49 +118,36 @@ namespace GUI.UserControls
             this.topPanel.BackColor = System.Drawing.Color.Transparent;
             this.topPanel.Controls.Add(this.lblHeaderDesc);
             this.topPanel.Controls.Add(this.lblHeaderTitle);
-            this.topPanel.Controls.Add(this.lblBreadcrumb);
             this.topPanel.Dock = System.Windows.Forms.DockStyle.Top;
             this.topPanel.FillColor = System.Drawing.Color.Transparent;
             this.topPanel.Location = new System.Drawing.Point(28, 20);
             this.topPanel.Margin = new System.Windows.Forms.Padding(0);
             this.topPanel.Name = "topPanel";
-            this.topPanel.Size = new System.Drawing.Size(1044, 76);
+            this.topPanel.Size = new System.Drawing.Size(1044, 58);
             this.topPanel.TabIndex = 2;
-            // 
-            // lblBreadcrumb
-            // 
-            this.lblBreadcrumb.AutoSize = true;
-            this.lblBreadcrumb.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this.lblBreadcrumb.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
-            this.lblBreadcrumb.Location = new System.Drawing.Point(2, 2);
-            this.lblBreadcrumb.Name = "lblBreadcrumb";
-            this.lblBreadcrumb.Size = new System.Drawing.Size(306, 19);
-            this.lblBreadcrumb.TabIndex = 0;
-            this.lblBreadcrumb.Text = "HỆ THỐNG THƯ VIỆN HCMUE  /  TÀI KHOẢN";
-            this.lblBreadcrumb.UseMnemonic = false;
             // 
             // lblHeaderTitle
             // 
             this.lblHeaderTitle.AutoSize = true;
-            this.lblHeaderTitle.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold);
-            this.lblHeaderTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
-            this.lblHeaderTitle.Location = new System.Drawing.Point(0, 20);
+            this.lblHeaderTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold);
+            this.lblHeaderTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
+            this.lblHeaderTitle.Location = new System.Drawing.Point(-2, 0);
             this.lblHeaderTitle.Name = "lblHeaderTitle";
-            this.lblHeaderTitle.Size = new System.Drawing.Size(430, 41);
+            this.lblHeaderTitle.Size = new System.Drawing.Size(430, 30);
             this.lblHeaderTitle.TabIndex = 1;
-            this.lblHeaderTitle.Text = "Tổng Quan Hồ Sơ Người Dùng";
+            this.lblHeaderTitle.Text = "THÔNG TIN TÀI KHOẢN";
             this.lblHeaderTitle.UseMnemonic = false;
             // 
             // lblHeaderDesc
             // 
             this.lblHeaderDesc.AutoSize = true;
-            this.lblHeaderDesc.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.lblHeaderDesc.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.5F);
             this.lblHeaderDesc.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
-            this.lblHeaderDesc.Location = new System.Drawing.Point(436, 34);
+            this.lblHeaderDesc.Location = new System.Drawing.Point(0, 32);
             this.lblHeaderDesc.Name = "lblHeaderDesc";
-            this.lblHeaderDesc.Size = new System.Drawing.Size(480, 21);
+            this.lblHeaderDesc.Size = new System.Drawing.Size(480, 20);
             this.lblHeaderDesc.TabIndex = 2;
-            this.lblHeaderDesc.Text = "•  Xem định danh cá nhân, vai trò quản trị và phân hệ chức năng";
+            this.lblHeaderDesc.Text = "Xem định danh cá nhân, vai trò quản trị và phân hệ chức năng";
             this.lblHeaderDesc.UseMnemonic = false;
             // 
             // botPanel
@@ -196,7 +183,7 @@ namespace GUI.UserControls
             this.infoPanel.AutoScroll = true;
             this.infoPanel.BackColor = System.Drawing.Color.Transparent;
             this.infoPanel.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
-            this.infoPanel.BorderRadius = 14;
+            this.infoPanel.BorderRadius = 4;
             this.infoPanel.BorderThickness = 1;
             this.infoPanel.Controls.Add(this.pnlLeftBottom);
             this.infoPanel.Controls.Add(this.pnlLeftMetrics);
@@ -241,7 +228,7 @@ namespace GUI.UserControls
             // 
             this.labelName.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.labelName.Font = new System.Drawing.Font("Segoe UI", 12.5F, System.Drawing.FontStyle.Bold);
+            this.labelName.Font = new System.Drawing.Font("Microsoft Sans Serif", 12.5F, System.Drawing.FontStyle.Bold);
             this.labelName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.labelName.Location = new System.Drawing.Point(0, 78);
             this.labelName.Name = "labelName";
@@ -254,7 +241,7 @@ namespace GUI.UserControls
             // 
             this.labelRole.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.labelRole.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(239)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
-            this.labelRole.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.labelRole.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.labelRole.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(78)))), ((int)(((byte)(216)))));
             this.labelRole.Location = new System.Drawing.Point(34, 106);
             this.labelRole.Name = "labelRole";
@@ -267,7 +254,7 @@ namespace GUI.UserControls
             // 
             this.labelMeta.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.labelMeta.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.labelMeta.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.5F);
             this.labelMeta.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.labelMeta.Location = new System.Drawing.Point(0, 134);
             this.labelMeta.Name = "labelMeta";
@@ -304,7 +291,7 @@ namespace GUI.UserControls
             // lblLeftIdCap
             // 
             this.lblLeftIdCap.AutoSize = true;
-            this.lblLeftIdCap.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.lblLeftIdCap.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.lblLeftIdCap.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(148)))), ((int)(((byte)(163)))), ((int)(((byte)(184)))));
             this.lblLeftIdCap.Location = new System.Drawing.Point(4, 4);
             this.lblLeftIdCap.Name = "lblLeftIdCap";
@@ -315,7 +302,7 @@ namespace GUI.UserControls
             // lblLeftIdVal
             // 
             this.lblLeftIdVal.AutoSize = true;
-            this.lblLeftIdVal.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.lblLeftIdVal.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.lblLeftIdVal.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.lblLeftIdVal.Location = new System.Drawing.Point(4, 22);
             this.lblLeftIdVal.Name = "lblLeftIdVal";
@@ -326,7 +313,7 @@ namespace GUI.UserControls
             // lblLeftRoleCap
             // 
             this.lblLeftRoleCap.AutoSize = true;
-            this.lblLeftRoleCap.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.lblLeftRoleCap.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.lblLeftRoleCap.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(148)))), ((int)(((byte)(163)))), ((int)(((byte)(184)))));
             this.lblLeftRoleCap.Location = new System.Drawing.Point(4, 52);
             this.lblLeftRoleCap.Name = "lblLeftRoleCap";
@@ -337,7 +324,7 @@ namespace GUI.UserControls
             // lblLeftRoleVal
             // 
             this.lblLeftRoleVal.AutoSize = true;
-            this.lblLeftRoleVal.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.lblLeftRoleVal.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.lblLeftRoleVal.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.lblLeftRoleVal.Location = new System.Drawing.Point(4, 70);
             this.lblLeftRoleVal.Name = "lblLeftRoleVal";
@@ -348,7 +335,7 @@ namespace GUI.UserControls
             // lblLeftStatusCap
             // 
             this.lblLeftStatusCap.AutoSize = true;
-            this.lblLeftStatusCap.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.lblLeftStatusCap.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.lblLeftStatusCap.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(148)))), ((int)(((byte)(163)))), ((int)(((byte)(184)))));
             this.lblLeftStatusCap.Location = new System.Drawing.Point(4, 100);
             this.lblLeftStatusCap.Name = "lblLeftStatusCap";
@@ -359,13 +346,13 @@ namespace GUI.UserControls
             // lblLeftStatusVal
             // 
             this.lblLeftStatusVal.AutoSize = true;
-            this.lblLeftStatusVal.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.lblLeftStatusVal.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
             this.lblLeftStatusVal.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(185)))), ((int)(((byte)(129)))));
             this.lblLeftStatusVal.Location = new System.Drawing.Point(4, 120);
             this.lblLeftStatusVal.Name = "lblLeftStatusVal";
             this.lblLeftStatusVal.Size = new System.Drawing.Size(155, 23);
             this.lblLeftStatusVal.TabIndex = 5;
-            this.lblLeftStatusVal.Text = "● Đang hoạt động";
+            this.lblLeftStatusVal.Text = "Đang hoạt động";
             // 
             // pnlLeftBottom
             // 
@@ -379,15 +366,15 @@ namespace GUI.UserControls
             // 
             // butChangePass
             // 
-            this.butChangePass.BorderRadius = 8;
+            this.butChangePass.BorderRadius = 3;
             this.butChangePass.Cursor = System.Windows.Forms.Cursors.Hand;
             this.butChangePass.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
             this.butChangePass.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.butChangePass.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
             this.butChangePass.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butChangePass.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.butChangePass.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.butChangePass.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
+            this.butChangePass.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
+            this.butChangePass.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold);
             this.butChangePass.ForeColor = System.Drawing.Color.White;
             this.butChangePass.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.butChangePass.Image = global::GUI.Properties.Resources.white_key_icon;
@@ -405,7 +392,7 @@ namespace GUI.UserControls
             // 
             this.featPanel.BackColor = System.Drawing.Color.Transparent;
             this.featPanel.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
-            this.featPanel.BorderRadius = 14;
+            this.featPanel.BorderRadius = 4;
             this.featPanel.BorderThickness = 1;
             this.featPanel.Controls.Add(this.flowPermissions);
             this.featPanel.Controls.Add(this.listView1);
@@ -427,7 +414,7 @@ namespace GUI.UserControls
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI", 12.5F, System.Drawing.FontStyle.Bold);
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12.5F, System.Drawing.FontStyle.Bold);
             this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.label1.Location = new System.Drawing.Point(24, 18);
             this.label1.Name = "label1";
@@ -439,7 +426,7 @@ namespace GUI.UserControls
             // lblInfoSubtitle
             // 
             this.lblInfoSubtitle.AutoSize = true;
-            this.lblInfoSubtitle.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.lblInfoSubtitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
             this.lblInfoSubtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(148)))), ((int)(((byte)(163)))), ((int)(((byte)(184)))));
             this.lblInfoSubtitle.Location = new System.Drawing.Point(25, 48);
             this.lblInfoSubtitle.Name = "lblInfoSubtitle";
@@ -484,7 +471,7 @@ namespace GUI.UserControls
             // lblCapMaND
             // 
             this.lblCapMaND.AutoSize = true;
-            this.lblCapMaND.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.lblCapMaND.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.lblCapMaND.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(148)))), ((int)(((byte)(163)))), ((int)(((byte)(184)))));
             this.lblCapMaND.Location = new System.Drawing.Point(2, 4);
             this.lblCapMaND.Name = "lblCapMaND";
@@ -495,7 +482,7 @@ namespace GUI.UserControls
             // labelMaND
             // 
             this.labelMaND.AutoSize = true;
-            this.labelMaND.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.labelMaND.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.labelMaND.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.labelMaND.Location = new System.Drawing.Point(2, 23);
             this.labelMaND.Name = "labelMaND";
@@ -517,7 +504,7 @@ namespace GUI.UserControls
             // lblCapUsr
             // 
             this.lblCapUsr.AutoSize = true;
-            this.lblCapUsr.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.lblCapUsr.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.lblCapUsr.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(148)))), ((int)(((byte)(163)))), ((int)(((byte)(184)))));
             this.lblCapUsr.Location = new System.Drawing.Point(2, 4);
             this.lblCapUsr.Name = "lblCapUsr";
@@ -528,7 +515,7 @@ namespace GUI.UserControls
             // labelUsrName
             // 
             this.labelUsrName.AutoSize = true;
-            this.labelUsrName.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.labelUsrName.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.labelUsrName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.labelUsrName.Location = new System.Drawing.Point(2, 23);
             this.labelUsrName.Name = "labelUsrName";
@@ -550,7 +537,7 @@ namespace GUI.UserControls
             // lblCapChucVu
             // 
             this.lblCapChucVu.AutoSize = true;
-            this.lblCapChucVu.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.lblCapChucVu.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.lblCapChucVu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(148)))), ((int)(((byte)(163)))), ((int)(((byte)(184)))));
             this.lblCapChucVu.Location = new System.Drawing.Point(2, 4);
             this.lblCapChucVu.Name = "lblCapChucVu";
@@ -561,7 +548,7 @@ namespace GUI.UserControls
             // labelChucVu
             // 
             this.labelChucVu.AutoSize = true;
-            this.labelChucVu.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.labelChucVu.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.labelChucVu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.labelChucVu.Location = new System.Drawing.Point(2, 23);
             this.labelChucVu.Name = "labelChucVu";
@@ -583,7 +570,7 @@ namespace GUI.UserControls
             // lblCapNgaySinh
             // 
             this.lblCapNgaySinh.AutoSize = true;
-            this.lblCapNgaySinh.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.lblCapNgaySinh.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.lblCapNgaySinh.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(148)))), ((int)(((byte)(163)))), ((int)(((byte)(184)))));
             this.lblCapNgaySinh.Location = new System.Drawing.Point(2, 4);
             this.lblCapNgaySinh.Name = "lblCapNgaySinh";
@@ -594,7 +581,7 @@ namespace GUI.UserControls
             // labelNgaySinh
             // 
             this.labelNgaySinh.AutoSize = true;
-            this.labelNgaySinh.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.labelNgaySinh.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.labelNgaySinh.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.labelNgaySinh.Location = new System.Drawing.Point(2, 23);
             this.labelNgaySinh.Name = "labelNgaySinh";
@@ -616,7 +603,7 @@ namespace GUI.UserControls
             // lblCapNhom
             // 
             this.lblCapNhom.AutoSize = true;
-            this.lblCapNhom.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.lblCapNhom.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.lblCapNhom.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(148)))), ((int)(((byte)(163)))), ((int)(((byte)(184)))));
             this.lblCapNhom.Location = new System.Drawing.Point(2, 4);
             this.lblCapNhom.Name = "lblCapNhom";
@@ -627,7 +614,7 @@ namespace GUI.UserControls
             // labelNhomQuyen
             // 
             this.labelNhomQuyen.AutoSize = true;
-            this.labelNhomQuyen.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.labelNhomQuyen.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.labelNhomQuyen.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.labelNhomQuyen.Location = new System.Drawing.Point(2, 23);
             this.labelNhomQuyen.Name = "labelNhomQuyen";
@@ -649,7 +636,7 @@ namespace GUI.UserControls
             // lblCapScope
             // 
             this.lblCapScope.AutoSize = true;
-            this.lblCapScope.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.lblCapScope.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.lblCapScope.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(148)))), ((int)(((byte)(163)))), ((int)(((byte)(184)))));
             this.lblCapScope.Location = new System.Drawing.Point(2, 4);
             this.lblCapScope.Name = "lblCapScope";
@@ -660,8 +647,8 @@ namespace GUI.UserControls
             // labelScope
             // 
             this.labelScope.AutoSize = true;
-            this.labelScope.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
-            this.labelScope.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.labelScope.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
+            this.labelScope.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.labelScope.Location = new System.Drawing.Point(2, 23);
             this.labelScope.Name = "labelScope";
             this.labelScope.Size = new System.Drawing.Size(207, 25);
@@ -673,7 +660,7 @@ namespace GUI.UserControls
             this.siticoneSeparator2.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.siticoneSeparator2.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
-            this.siticoneSeparator2.Location = new System.Drawing.Point(26, 242);
+            this.siticoneSeparator2.Location = new System.Drawing.Point(26, 224);
             this.siticoneSeparator2.Name = "siticoneSeparator2";
             this.siticoneSeparator2.Size = new System.Drawing.Size(662, 10);
             this.siticoneSeparator2.TabIndex = 4;
@@ -681,11 +668,11 @@ namespace GUI.UserControls
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Segoe UI", 12.5F, System.Drawing.FontStyle.Bold);
-            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
-            this.label2.Location = new System.Drawing.Point(24, 260);
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.5F, System.Drawing.FontStyle.Bold);
+            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
+            this.label2.Location = new System.Drawing.Point(24, 240);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(378, 30);
+            this.label2.Size = new System.Drawing.Size(378, 25);
             this.label2.TabIndex = 5;
             this.label2.Text = "Phân Hệ & Quyền Hạn Được Cấp Phép";
             this.label2.UseMnemonic = false;
@@ -693,9 +680,9 @@ namespace GUI.UserControls
             // lblFeatSubtitle
             // 
             this.lblFeatSubtitle.AutoSize = true;
-            this.lblFeatSubtitle.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.lblFeatSubtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(148)))), ((int)(((byte)(163)))), ((int)(((byte)(184)))));
-            this.lblFeatSubtitle.Location = new System.Drawing.Point(25, 290);
+            this.lblFeatSubtitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
+            this.lblFeatSubtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
+            this.lblFeatSubtitle.Location = new System.Drawing.Point(25, 266);
             this.lblFeatSubtitle.Name = "lblFeatSubtitle";
             this.lblFeatSubtitle.Size = new System.Drawing.Size(434, 20);
             this.lblFeatSubtitle.TabIndex = 6;
@@ -708,11 +695,11 @@ namespace GUI.UserControls
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.flowPermissions.AutoScroll = true;
-            this.flowPermissions.Location = new System.Drawing.Point(26, 320);
+            this.flowPermissions.Location = new System.Drawing.Point(26, 294);
             this.flowPermissions.Margin = new System.Windows.Forms.Padding(0);
             this.flowPermissions.Name = "flowPermissions";
             this.flowPermissions.Padding = new System.Windows.Forms.Padding(0, 4, 0, 0);
-            this.flowPermissions.Size = new System.Drawing.Size(662, 348);
+            this.flowPermissions.Size = new System.Drawing.Size(662, 374);
             this.flowPermissions.TabIndex = 7;
             // 
             // listView1

@@ -148,26 +148,26 @@ namespace GUI.UserControls
                         row.DefaultCellStyle.SelectionForeColor = Color.FromArgb(153, 27, 27);
 
                         row.Cells["HanTra"].Style.ForeColor = Color.FromArgb(220, 38, 38);
-                        row.Cells["HanTra"].Style.Font = new Font(PhieuMuonGrid.Font.FontFamily, 9.5f, FontStyle.Bold);
+                        row.Cells["HanTra"].Style.Font = new Font("Microsoft Sans Serif", 9.5f, FontStyle.Bold);
 
                         row.Cells["NgayTra"].Style.ForeColor = Color.FromArgb(220, 38, 38);
-                        row.Cells["NgayTra"].Style.Font = new Font(PhieuMuonGrid.Font.FontFamily, 9.5f, FontStyle.Bold);
+                        row.Cells["NgayTra"].Style.Font = new Font("Microsoft Sans Serif", 9.5f, FontStyle.Bold);
 
                         row.Cells["SoTienPhat"].Style.ForeColor = Color.FromArgb(220, 38, 38);
-                        row.Cells["SoTienPhat"].Style.Font = new Font(PhieuMuonGrid.Font.FontFamily, 9.5f, FontStyle.Bold);
+                        row.Cells["SoTienPhat"].Style.Font = new Font("Microsoft Sans Serif", 9.5f, FontStyle.Bold);
                     }
                     else if (isChuaTra && !isQuaHan)
                     {
                         // Đang mượn trong hạn
-                        row.Cells["NgayTra"].Style.ForeColor = Color.FromArgb(37, 99, 235); // Blue-600
-                        row.Cells["NgayTra"].Style.Font = new Font(PhieuMuonGrid.Font.FontFamily, 9.5f, FontStyle.Bold);
+                        row.Cells["NgayTra"].Style.ForeColor = Color.FromArgb(42, 75, 141);
+                        row.Cells["NgayTra"].Style.Font = new Font("Microsoft Sans Serif", 9.5f, FontStyle.Bold);
                     }
                     else if (!isChuaTra && soNgayTre > 0)
                     {
                         // Đã trả nhưng trễ hạn
                         row.Cells["NgayTra"].Style.ForeColor = Color.FromArgb(217, 119, 6); // Amber-600
                         row.Cells["SoTienPhat"].Style.ForeColor = Color.FromArgb(220, 38, 38);
-                        row.Cells["SoTienPhat"].Style.Font = new Font(PhieuMuonGrid.Font.FontFamily, 9.5f, FontStyle.Bold);
+                        row.Cells["SoTienPhat"].Style.Font = new Font("Microsoft Sans Serif", 9.5f, FontStyle.Bold);
                     }
                     else
                     {
@@ -181,13 +181,13 @@ namespace GUI.UserControls
             {
                 lblGridDesc.Text = $"Bạn có {countQuaHan} cuốn sách quá hạn, vui lòng trả sớm để tránh phát sinh thêm phí.";
                 lblGridDesc.ForeColor = Color.FromArgb(220, 38, 38);
-                lblGridDesc.Font = new Font("Segoe UI", 9.5f, FontStyle.Bold);
+                lblGridDesc.Font = new Font("Microsoft Sans Serif", 9.5f, FontStyle.Bold);
             }
             else
             {
-                lblGridDesc.Text = "• Theo dõi chi tiết các phiếu mượn, hạn trả và phí phạt quá hạn (nếu có)";
+                lblGridDesc.Text = "Theo dõi chi tiết các phiếu mượn, hạn trả và phí phạt quá hạn (nếu có)";
                 lblGridDesc.ForeColor = Color.FromArgb(100, 116, 139);
-                lblGridDesc.Font = new Font("Segoe UI", 9.0f, FontStyle.Regular);
+                lblGridDesc.Font = new Font("Microsoft Sans Serif", 9.0f, FontStyle.Regular);
             }
         }
 

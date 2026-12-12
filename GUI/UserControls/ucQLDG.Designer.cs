@@ -67,9 +67,9 @@ namespace GUI.UserControls
             this.butLoaiDG.BackColor = System.Drawing.Color.Transparent;
             this.butLoaiDG.BorderColor = System.Drawing.Color.Transparent;
             this.butLoaiDG.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
-            this.butLoaiDG.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butLoaiDG.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butLoaiDG.CheckedState.FillColor = System.Drawing.Color.Transparent;
-            this.butLoaiDG.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butLoaiDG.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butLoaiDG.CustomBorderColor = System.Drawing.Color.Transparent;
             this.butLoaiDG.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butLoaiDG.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -78,7 +78,7 @@ namespace GUI.UserControls
             this.butLoaiDG.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butLoaiDG.Dock = System.Windows.Forms.DockStyle.Left;
             this.butLoaiDG.FillColor = System.Drawing.Color.Transparent;
-            this.butLoaiDG.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.butLoaiDG.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold);
             this.butLoaiDG.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.butLoaiDG.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.butLoaiDG.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
@@ -96,9 +96,9 @@ namespace GUI.UserControls
             this.butDocGia.BorderColor = System.Drawing.Color.Transparent;
             this.butDocGia.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
             this.butDocGia.Checked = true;
-            this.butDocGia.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butDocGia.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butDocGia.CheckedState.FillColor = System.Drawing.Color.Transparent;
-            this.butDocGia.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butDocGia.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butDocGia.CustomBorderColor = System.Drawing.Color.Transparent;
             this.butDocGia.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butDocGia.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -107,7 +107,7 @@ namespace GUI.UserControls
             this.butDocGia.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butDocGia.Dock = System.Windows.Forms.DockStyle.Left;
             this.butDocGia.FillColor = System.Drawing.Color.Transparent;
-            this.butDocGia.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.butDocGia.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold);
             this.butDocGia.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.butDocGia.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.butDocGia.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));

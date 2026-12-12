@@ -115,13 +115,13 @@ namespace GUI.UserControls
             // parentPanel
             // 
             this.parentPanel.AutoScroll = true;
-            this.parentPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.parentPanel.BackColor = System.Drawing.Color.WhiteSmoke;
             this.parentPanel.Controls.Add(this.cardPhieuMuon);
             this.parentPanel.Controls.Add(this.pnlSpacerMid);
             this.parentPanel.Controls.Add(this.pnlProfileSection);
             this.parentPanel.Controls.Add(this.topPanel);
             this.parentPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.parentPanel.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.parentPanel.FillColor = System.Drawing.Color.WhiteSmoke;
             this.parentPanel.Location = new System.Drawing.Point(0, 0);
             this.parentPanel.Margin = new System.Windows.Forms.Padding(0);
             this.parentPanel.Name = "parentPanel";
@@ -133,7 +133,7 @@ namespace GUI.UserControls
             // 
             this.cardPhieuMuon.BackColor = System.Drawing.Color.White;
             this.cardPhieuMuon.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
-            this.cardPhieuMuon.BorderRadius = 14;
+            this.cardPhieuMuon.BorderRadius = 4;
             this.cardPhieuMuon.BorderThickness = 1;
             this.cardPhieuMuon.Controls.Add(this.PhieuMuonGrid);
             this.cardPhieuMuon.Controls.Add(this.pnlGridHeader);
@@ -151,7 +151,7 @@ namespace GUI.UserControls
             this.PhieuMuonGrid.AllowUserToDeleteRows = false;
             this.PhieuMuonGrid.AllowUserToResizeRows = false;
             dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.5F);
             dataGridViewCellStyle1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             dataGridViewCellStyle1.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(239)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
             dataGridViewCellStyle1.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
@@ -162,10 +162,10 @@ namespace GUI.UserControls
             this.PhieuMuonGrid.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
             this.PhieuMuonGrid.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
             dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.5F, System.Drawing.FontStyle.Bold);
             dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
             dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
             this.PhieuMuonGrid.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
@@ -181,7 +181,7 @@ namespace GUI.UserControls
             this.SoTienPhat});
             dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.5F);
             dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(239)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
             dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
@@ -207,16 +207,16 @@ namespace GUI.UserControls
             this.PhieuMuonGrid.ThemeStyle.AlternatingRowsStyle.SelectionForeColor = System.Drawing.Color.Empty;
             this.PhieuMuonGrid.ThemeStyle.BackColor = System.Drawing.Color.White;
             this.PhieuMuonGrid.ThemeStyle.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
-            this.PhieuMuonGrid.ThemeStyle.HeaderStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.PhieuMuonGrid.ThemeStyle.HeaderStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.PhieuMuonGrid.ThemeStyle.HeaderStyle.BorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            this.PhieuMuonGrid.ThemeStyle.HeaderStyle.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.PhieuMuonGrid.ThemeStyle.HeaderStyle.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.5F, System.Drawing.FontStyle.Bold);
             this.PhieuMuonGrid.ThemeStyle.HeaderStyle.ForeColor = System.Drawing.Color.White;
             this.PhieuMuonGrid.ThemeStyle.HeaderStyle.HeaightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             this.PhieuMuonGrid.ThemeStyle.HeaderStyle.Height = 40;
             this.PhieuMuonGrid.ThemeStyle.ReadOnly = true;
             this.PhieuMuonGrid.ThemeStyle.RowsStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.PhieuMuonGrid.ThemeStyle.RowsStyle.BorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
-            this.PhieuMuonGrid.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.PhieuMuonGrid.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.5F);
             this.PhieuMuonGrid.ThemeStyle.RowsStyle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.PhieuMuonGrid.ThemeStyle.RowsStyle.Height = 36;
             this.PhieuMuonGrid.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(239)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
@@ -291,20 +291,20 @@ namespace GUI.UserControls
             // lblGridDesc
             // 
             this.lblGridDesc.AutoSize = true;
-            this.lblGridDesc.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.lblGridDesc.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
             this.lblGridDesc.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.lblGridDesc.Location = new System.Drawing.Point(2, 26);
             this.lblGridDesc.Name = "lblGridDesc";
             this.lblGridDesc.Size = new System.Drawing.Size(462, 20);
             this.lblGridDesc.TabIndex = 1;
-            this.lblGridDesc.Text = "• Theo dõi chi tiết các phiếu mượn, hạn trả và phí phạt quá hạn (nếu có)";
+            this.lblGridDesc.Text = "Theo dõi chi tiết các phiếu mượn, hạn trả và phí phạt quá hạn (nếu có)";
             this.lblGridDesc.UseMnemonic = false;
             // 
             // label12
             // 
             this.label12.AutoSize = true;
-            this.label12.Font = new System.Drawing.Font("Segoe UI", 12.5F, System.Drawing.FontStyle.Bold);
-            this.label12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.label12.Font = new System.Drawing.Font("Microsoft Sans Serif", 12.5F, System.Drawing.FontStyle.Bold);
+            this.label12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.label12.Location = new System.Drawing.Point(0, 0);
             this.label12.Name = "label12";
             this.label12.Size = new System.Drawing.Size(248, 30);
@@ -337,7 +337,7 @@ namespace GUI.UserControls
             // 
             this.pnlRightCard.BackColor = System.Drawing.Color.White;
             this.pnlRightCard.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
-            this.pnlRightCard.BorderRadius = 14;
+            this.pnlRightCard.BorderRadius = 4;
             this.pnlRightCard.BorderThickness = 1;
             this.pnlRightCard.Controls.Add(this.tableInfo);
             this.pnlRightCard.Controls.Add(this.sepDetails);
@@ -387,7 +387,7 @@ namespace GUI.UserControls
             // 
             this.labelEmail.AutoEllipsis = true;
             this.labelEmail.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.labelEmail.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.labelEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.labelEmail.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.labelEmail.Location = new System.Drawing.Point(0, 18);
             this.labelEmail.Name = "labelEmail";
@@ -400,7 +400,7 @@ namespace GUI.UserControls
             // 
             this.label7.AutoSize = true;
             this.label7.Dock = System.Windows.Forms.DockStyle.Top;
-            this.label7.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.label7.Location = new System.Drawing.Point(0, 0);
             this.label7.Name = "label7";
@@ -424,7 +424,7 @@ namespace GUI.UserControls
             // 
             this.labelDiaChi.AutoEllipsis = true;
             this.labelDiaChi.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.labelDiaChi.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.labelDiaChi.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.labelDiaChi.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.labelDiaChi.Location = new System.Drawing.Point(0, 18);
             this.labelDiaChi.Name = "labelDiaChi";
@@ -437,7 +437,7 @@ namespace GUI.UserControls
             // 
             this.label6.AutoSize = true;
             this.label6.Dock = System.Windows.Forms.DockStyle.Top;
-            this.label6.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.label6.Location = new System.Drawing.Point(0, 0);
             this.label6.Name = "label6";
@@ -461,7 +461,7 @@ namespace GUI.UserControls
             // 
             this.labelNgayHetHan.AutoEllipsis = true;
             this.labelNgayHetHan.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.labelNgayHetHan.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.labelNgayHetHan.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.labelNgayHetHan.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.labelNgayHetHan.Location = new System.Drawing.Point(0, 18);
             this.labelNgayHetHan.Name = "labelNgayHetHan";
@@ -474,7 +474,7 @@ namespace GUI.UserControls
             // 
             this.label9.AutoSize = true;
             this.label9.Dock = System.Windows.Forms.DockStyle.Top;
-            this.label9.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.label9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.label9.Location = new System.Drawing.Point(0, 0);
             this.label9.Name = "label9";
@@ -498,7 +498,7 @@ namespace GUI.UserControls
             // 
             this.labelNgayLapThe.AutoEllipsis = true;
             this.labelNgayLapThe.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.labelNgayLapThe.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.labelNgayLapThe.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.labelNgayLapThe.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.labelNgayLapThe.Location = new System.Drawing.Point(0, 18);
             this.labelNgayLapThe.Name = "labelNgayLapThe";
@@ -511,7 +511,7 @@ namespace GUI.UserControls
             // 
             this.label8.AutoSize = true;
             this.label8.Dock = System.Windows.Forms.DockStyle.Top;
-            this.label8.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.label8.Location = new System.Drawing.Point(0, 0);
             this.label8.Name = "label8";
@@ -535,7 +535,7 @@ namespace GUI.UserControls
             // 
             this.labelTongNo.AutoEllipsis = true;
             this.labelTongNo.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.labelTongNo.Font = new System.Drawing.Font("Segoe UI", 11.5F, System.Drawing.FontStyle.Bold);
+            this.labelTongNo.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.5F, System.Drawing.FontStyle.Bold);
             this.labelTongNo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
             this.labelTongNo.Location = new System.Drawing.Point(0, 18);
             this.labelTongNo.Name = "labelTongNo";
@@ -548,7 +548,7 @@ namespace GUI.UserControls
             // 
             this.label10.AutoSize = true;
             this.label10.Dock = System.Windows.Forms.DockStyle.Top;
-            this.label10.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.label10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.label10.Location = new System.Drawing.Point(0, 0);
             this.label10.Name = "label10";
@@ -572,7 +572,7 @@ namespace GUI.UserControls
             // 
             this.labelNgaySinh.AutoEllipsis = true;
             this.labelNgaySinh.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.labelNgaySinh.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.labelNgaySinh.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.labelNgaySinh.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.labelNgaySinh.Location = new System.Drawing.Point(0, 18);
             this.labelNgaySinh.Name = "labelNgaySinh";
@@ -585,7 +585,7 @@ namespace GUI.UserControls
             // 
             this.label5.AutoSize = true;
             this.label5.Dock = System.Windows.Forms.DockStyle.Top;
-            this.label5.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold);
             this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.label5.Location = new System.Drawing.Point(0, 0);
             this.label5.Name = "label5";
@@ -608,7 +608,7 @@ namespace GUI.UserControls
             // 
             this.lblSubtitleDetails.AutoSize = true;
             this.lblSubtitleDetails.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblSubtitleDetails.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.lblSubtitleDetails.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
             this.lblSubtitleDetails.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.lblSubtitleDetails.Location = new System.Drawing.Point(24, 42);
             this.lblSubtitleDetails.Name = "lblSubtitleDetails";
@@ -621,8 +621,8 @@ namespace GUI.UserControls
             // 
             this.lblTitleDetails.AutoSize = true;
             this.lblTitleDetails.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblTitleDetails.Font = new System.Drawing.Font("Segoe UI", 12.5F, System.Drawing.FontStyle.Bold);
-            this.lblTitleDetails.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.lblTitleDetails.Font = new System.Drawing.Font("Microsoft Sans Serif", 12.5F, System.Drawing.FontStyle.Bold);
+            this.lblTitleDetails.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.lblTitleDetails.Location = new System.Drawing.Point(24, 16);
             this.lblTitleDetails.Name = "lblTitleDetails";
             this.lblTitleDetails.Size = new System.Drawing.Size(311, 30);
@@ -644,7 +644,7 @@ namespace GUI.UserControls
             // 
             this.pnlLeftCard.BackColor = System.Drawing.Color.White;
             this.pnlLeftCard.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
-            this.pnlLeftCard.BorderRadius = 14;
+            this.pnlLeftCard.BorderRadius = 4;
             this.pnlLeftCard.BorderThickness = 1;
             this.pnlLeftCard.Controls.Add(this.butChange);
             this.pnlLeftCard.Controls.Add(this.pnlLeftMetrics);
@@ -661,17 +661,17 @@ namespace GUI.UserControls
             // 
             // butChange
             // 
-            this.butChange.BorderRadius = 8;
+            this.butChange.BorderRadius = 3;
             this.butChange.Cursor = System.Windows.Forms.Cursors.Hand;
             this.butChange.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
             this.butChange.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.butChange.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
             this.butChange.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butChange.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.butChange.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
-            this.butChange.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.butChange.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
+            this.butChange.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.5F, System.Drawing.FontStyle.Bold);
             this.butChange.ForeColor = System.Drawing.Color.White;
-            this.butChange.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(110)))), ((int)(((byte)(253)))));
+            this.butChange.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(95)))), ((int)(((byte)(170)))));
             this.butChange.Image = global::GUI.Properties.Resources.white_key_icon1;
             this.butChange.ImageOffset = new System.Drawing.Point(-2, 0);
             this.butChange.ImageSize = new System.Drawing.Size(16, 16);
@@ -695,7 +695,7 @@ namespace GUI.UserControls
             // labelTenDangNhap
             // 
             this.labelTenDangNhap.Dock = System.Windows.Forms.DockStyle.Top;
-            this.labelTenDangNhap.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.labelTenDangNhap.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
             this.labelTenDangNhap.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.labelTenDangNhap.Location = new System.Drawing.Point(0, 22);
             this.labelTenDangNhap.Name = "labelTenDangNhap";
@@ -708,7 +708,7 @@ namespace GUI.UserControls
             // labelMaDG
             // 
             this.labelMaDG.Dock = System.Windows.Forms.DockStyle.Top;
-            this.labelMaDG.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.labelMaDG.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.5F, System.Drawing.FontStyle.Bold);
             this.labelMaDG.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(85)))), ((int)(((byte)(105)))));
             this.labelMaDG.Location = new System.Drawing.Point(0, 0);
             this.labelMaDG.Name = "labelMaDG";
@@ -732,7 +732,7 @@ namespace GUI.UserControls
             // 
             this.labelLoaiDG.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(239)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
             this.labelLoaiDG.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.labelLoaiDG.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.labelLoaiDG.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.labelLoaiDG.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(78)))), ((int)(((byte)(216)))));
             this.labelLoaiDG.Location = new System.Drawing.Point(60, 2);
             this.labelLoaiDG.Name = "labelLoaiDG";
@@ -746,7 +746,7 @@ namespace GUI.UserControls
             // 
             this.labelHoTen.AutoEllipsis = true;
             this.labelHoTen.Dock = System.Windows.Forms.DockStyle.Top;
-            this.labelHoTen.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
+            this.labelHoTen.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Bold);
             this.labelHoTen.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.labelHoTen.Location = new System.Drawing.Point(20, 80);
             this.labelHoTen.Name = "labelHoTen";
@@ -774,43 +774,42 @@ namespace GUI.UserControls
             this.topPanel.BackColor = System.Drawing.Color.Transparent;
             this.topPanel.Controls.Add(this.lblHeaderDesc);
             this.topPanel.Controls.Add(this.lblHeaderTitle);
-            this.topPanel.Controls.Add(this.lblBreadcrumb);
-            this.topPanel.Dock = System.Windows.Forms.DockStyle.Top;
+                        this.topPanel.Dock = System.Windows.Forms.DockStyle.Top;
             this.topPanel.FillColor = System.Drawing.Color.Transparent;
             this.topPanel.Location = new System.Drawing.Point(28, 16);
             this.topPanel.Margin = new System.Windows.Forms.Padding(0);
             this.topPanel.Name = "topPanel";
-            this.topPanel.Size = new System.Drawing.Size(1294, 82);
+            this.topPanel.Size = new System.Drawing.Size(1294, 58);
             this.topPanel.TabIndex = 0;
             // 
             // lblHeaderDesc
             // 
             this.lblHeaderDesc.AutoSize = true;
-            this.lblHeaderDesc.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.lblHeaderDesc.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.5F);
             this.lblHeaderDesc.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
-            this.lblHeaderDesc.Location = new System.Drawing.Point(0, 56);
+            this.lblHeaderDesc.Location = new System.Drawing.Point(0, 32);
             this.lblHeaderDesc.Name = "lblHeaderDesc";
             this.lblHeaderDesc.Size = new System.Drawing.Size(465, 21);
             this.lblHeaderDesc.TabIndex = 2;
-            this.lblHeaderDesc.Text = "• Quản lý thông tin thẻ thư viện và lịch sử các đợt mượn trả sách";
+            this.lblHeaderDesc.Text = "Quản lý thông tin thẻ thư viện và lịch sử các đợt mượn trả sách";
             this.lblHeaderDesc.UseMnemonic = false;
             // 
             // lblHeaderTitle
             // 
             this.lblHeaderTitle.AutoSize = true;
-            this.lblHeaderTitle.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold);
-            this.lblHeaderTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
-            this.lblHeaderTitle.Location = new System.Drawing.Point(-3, 18);
+            this.lblHeaderTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold);
+            this.lblHeaderTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
+            this.lblHeaderTitle.Location = new System.Drawing.Point(-2, 0);
             this.lblHeaderTitle.Name = "lblHeaderTitle";
             this.lblHeaderTitle.Size = new System.Drawing.Size(394, 41);
             this.lblHeaderTitle.TabIndex = 1;
-            this.lblHeaderTitle.Text = "Thông Tin Tài Khoản Độc Giả";
+            this.lblHeaderTitle.Text = "THÔNG TIN TÀI KHOẢN ĐỘC GIẢ";
             this.lblHeaderTitle.UseMnemonic = false;
             // 
             // lblBreadcrumb
             // 
             this.lblBreadcrumb.AutoSize = true;
-            this.lblBreadcrumb.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
+            this.lblBreadcrumb.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.5F, System.Drawing.FontStyle.Bold);
             this.lblBreadcrumb.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.lblBreadcrumb.Location = new System.Drawing.Point(0, 0);
             this.lblBreadcrumb.Name = "lblBreadcrumb";

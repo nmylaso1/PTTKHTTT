@@ -83,7 +83,7 @@ namespace GUI
             // 
             // controlPanel
             // 
-            this.controlPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(10)))), ((int)(((byte)(36)))), ((int)(((byte)(82)))));
+            this.controlPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.controlPanel.Controls.Add(this.label2);
             this.controlPanel.Controls.Add(this.siticonePictureBox1);
             this.controlPanel.Controls.Add(this.miniControlBox);
@@ -97,7 +97,7 @@ namespace GUI
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.White;
             this.label2.Location = new System.Drawing.Point(78, 19);
             this.label2.Name = "label2";
@@ -122,7 +122,7 @@ namespace GUI
             this.miniControlBox.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.miniControlBox.ControlBoxType = Siticone.Desktop.UI.WinForms.Enums.ControlBoxType.MinimizeBox;
             this.miniControlBox.FillColor = System.Drawing.Color.Transparent;
-            this.miniControlBox.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.miniControlBox.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.miniControlBox.IconColor = System.Drawing.Color.White;
             this.miniControlBox.Location = new System.Drawing.Point(862, 16);
             this.miniControlBox.Name = "miniControlBox";
@@ -146,7 +146,7 @@ namespace GUI
             | System.Windows.Forms.AnchorStyles.Right)));
             this.mainPanel.BackColor = System.Drawing.Color.White;
             this.mainPanel.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
-            this.mainPanel.BorderRadius = 14;
+            this.mainPanel.BorderRadius = 4;
             this.mainPanel.BorderThickness = 1;
             this.mainPanel.Controls.Add(this.labelNgayTra);
             this.mainPanel.Controls.Add(this.isDaTra);
@@ -177,7 +177,7 @@ namespace GUI
             this.mainPanel.Controls.Add(this.label1);
             this.mainPanel.Location = new System.Drawing.Point(35, 88);
             this.mainPanel.Name = "mainPanel";
-            this.mainPanel.ShadowDecoration.BorderRadius = 14;
+            this.mainPanel.ShadowDecoration.BorderRadius = 4;
             this.mainPanel.ShadowDecoration.Color = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
             this.mainPanel.ShadowDecoration.Depth = 15;
             this.mainPanel.ShadowDecoration.Enabled = true;
@@ -187,8 +187,8 @@ namespace GUI
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(10)))), ((int)(((byte)(36)))), ((int)(((byte)(82)))));
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.label1.Location = new System.Drawing.Point(36, 18);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(382, 38);
@@ -198,7 +198,7 @@ namespace GUI
             // labelSoPhieu
             // 
             this.labelSoPhieu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(239)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
-            this.labelSoPhieu.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelSoPhieu.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelSoPhieu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(78)))), ((int)(((byte)(216)))));
             this.labelSoPhieu.Location = new System.Drawing.Point(680, 20);
             this.labelSoPhieu.Name = "labelSoPhieu";
@@ -218,8 +218,8 @@ namespace GUI
             // label10
             // 
             this.label10.AutoSize = true;
-            this.label10.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.label10.Location = new System.Drawing.Point(36, 80);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(201, 23);
@@ -229,7 +229,7 @@ namespace GUI
             // labelMaCS
             // 
             this.labelMaCS.AutoSize = true;
-            this.labelMaCS.Font = new System.Drawing.Font("Segoe UI", 9.8F);
+            this.labelMaCS.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.8F);
             this.labelMaCS.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.labelMaCS.Location = new System.Drawing.Point(36, 110);
             this.labelMaCS.Name = "labelMaCS";
@@ -240,7 +240,7 @@ namespace GUI
             // labelTenCS
             // 
             this.labelTenCS.AutoSize = true;
-            this.labelTenCS.Font = new System.Drawing.Font("Segoe UI", 9.8F);
+            this.labelTenCS.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.8F);
             this.labelTenCS.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.labelTenCS.Location = new System.Drawing.Point(36, 140);
             this.labelTenCS.Name = "labelTenCS";
@@ -251,7 +251,7 @@ namespace GUI
             // labelTheLoai
             // 
             this.labelTheLoai.AutoSize = true;
-            this.labelTheLoai.Font = new System.Drawing.Font("Segoe UI", 9.8F);
+            this.labelTheLoai.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.8F);
             this.labelTheLoai.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.labelTheLoai.Location = new System.Drawing.Point(36, 170);
             this.labelTheLoai.Name = "labelTheLoai";
@@ -271,8 +271,8 @@ namespace GUI
             // label13
             // 
             this.label13.AutoSize = true;
-            this.label13.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label13.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.label13.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label13.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.label13.Location = new System.Drawing.Point(475, 80);
             this.label13.Name = "label13";
             this.label13.Size = new System.Drawing.Size(179, 23);
@@ -282,7 +282,7 @@ namespace GUI
             // labelMaDG
             // 
             this.labelMaDG.AutoSize = true;
-            this.labelMaDG.Font = new System.Drawing.Font("Segoe UI", 9.8F);
+            this.labelMaDG.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.8F);
             this.labelMaDG.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.labelMaDG.Location = new System.Drawing.Point(475, 110);
             this.labelMaDG.Name = "labelMaDG";
@@ -293,7 +293,7 @@ namespace GUI
             // labelHoTen
             // 
             this.labelHoTen.AutoSize = true;
-            this.labelHoTen.Font = new System.Drawing.Font("Segoe UI", 9.8F);
+            this.labelHoTen.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.8F);
             this.labelHoTen.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.labelHoTen.Location = new System.Drawing.Point(475, 140);
             this.labelHoTen.Name = "labelHoTen";
@@ -304,7 +304,7 @@ namespace GUI
             // labelTongNoHienTai
             // 
             this.labelTongNoHienTai.AutoSize = true;
-            this.labelTongNoHienTai.Font = new System.Drawing.Font("Segoe UI", 9.8F);
+            this.labelTongNoHienTai.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.8F);
             this.labelTongNoHienTai.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.labelTongNoHienTai.Location = new System.Drawing.Point(475, 170);
             this.labelTongNoHienTai.Name = "labelTongNoHienTai";
@@ -315,8 +315,8 @@ namespace GUI
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.label8.Location = new System.Drawing.Point(36, 222);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(325, 23);
@@ -326,7 +326,7 @@ namespace GUI
             // label12
             // 
             this.label12.AutoSize = true;
-            this.label12.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label12.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.label12.Location = new System.Drawing.Point(36, 260);
             this.label12.Name = "label12";
@@ -337,7 +337,7 @@ namespace GUI
             // labelNgayMuon
             // 
             this.labelNgayMuon.AutoSize = true;
-            this.labelNgayMuon.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelNgayMuon.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelNgayMuon.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.labelNgayMuon.Location = new System.Drawing.Point(36, 282);
             this.labelNgayMuon.Name = "labelNgayMuon";
@@ -348,7 +348,7 @@ namespace GUI
             // label11
             // 
             this.label11.AutoSize = true;
-            this.label11.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label11.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label11.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.label11.Location = new System.Drawing.Point(235, 260);
             this.label11.Name = "label11";
@@ -359,7 +359,7 @@ namespace GUI
             // labelHanTra
             // 
             this.labelHanTra.AutoSize = true;
-            this.labelHanTra.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelHanTra.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelHanTra.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(217)))), ((int)(((byte)(119)))), ((int)(((byte)(6)))));
             this.labelHanTra.Location = new System.Drawing.Point(235, 282);
             this.labelHanTra.Name = "labelHanTra";
@@ -370,7 +370,7 @@ namespace GUI
             // label16
             // 
             this.label16.AutoSize = true;
-            this.label16.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label16.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label16.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.label16.Location = new System.Drawing.Point(36, 330);
             this.label16.Name = "label16";
@@ -385,7 +385,7 @@ namespace GUI
             this.dateNgayTra.BorderThickness = 1;
             this.dateNgayTra.Checked = true;
             this.dateNgayTra.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
-            this.dateNgayTra.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dateNgayTra.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.dateNgayTra.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.dateNgayTra.Format = System.Windows.Forms.DateTimePickerFormat.Short;
             this.dateNgayTra.Location = new System.Drawing.Point(36, 355);
@@ -401,7 +401,7 @@ namespace GUI
             // labelNgayTra
             // 
             this.labelNgayTra.AutoSize = true;
-            this.labelNgayTra.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelNgayTra.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelNgayTra.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(185)))), ((int)(((byte)(129)))));
             this.labelNgayTra.Location = new System.Drawing.Point(36, 360);
             this.labelNgayTra.Name = "labelNgayTra";
@@ -412,14 +412,14 @@ namespace GUI
             // isDaTra
             // 
             this.isDaTra.AutoSize = true;
-            this.isDaTra.CheckedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.isDaTra.CheckedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.isDaTra.CheckedState.BorderRadius = 4;
             this.isDaTra.CheckedState.BorderThickness = 1;
-            this.isDaTra.CheckedState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.isDaTra.CheckedState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.isDaTra.CheckMarkColor = System.Drawing.Color.White;
             this.isDaTra.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.isDaTra.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.isDaTra.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.isDaTra.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.isDaTra.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.isDaTra.Location = new System.Drawing.Point(235, 360);
             this.isDaTra.Name = "isDaTra";
             this.isDaTra.Size = new System.Drawing.Size(176, 28);
@@ -443,7 +443,7 @@ namespace GUI
             // labelSoNgayTre
             // 
             this.labelSoNgayTre.AutoSize = true;
-            this.labelSoNgayTre.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelSoNgayTre.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelSoNgayTre.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.labelSoNgayTre.Location = new System.Drawing.Point(475, 260);
             this.labelSoNgayTre.Name = "labelSoNgayTre";
@@ -454,7 +454,7 @@ namespace GUI
             // labelDonGiaPhat
             // 
             this.labelDonGiaPhat.AutoSize = true;
-            this.labelDonGiaPhat.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelDonGiaPhat.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelDonGiaPhat.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.labelDonGiaPhat.Location = new System.Drawing.Point(475, 295);
             this.labelDonGiaPhat.Name = "labelDonGiaPhat";
@@ -465,7 +465,7 @@ namespace GUI
             // labelTienPhat
             // 
             this.labelTienPhat.AutoSize = true;
-            this.labelTienPhat.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelTienPhat.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelTienPhat.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
             this.labelTienPhat.Location = new System.Drawing.Point(475, 330);
             this.labelTienPhat.Name = "labelTienPhat";
@@ -476,7 +476,7 @@ namespace GUI
             // labelTongNoMoi
             // 
             this.labelTongNoMoi.AutoSize = true;
-            this.labelTongNoMoi.Font = new System.Drawing.Font("Segoe UI", 11.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelTongNoMoi.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelTongNoMoi.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(78)))), ((int)(((byte)(216)))));
             this.labelTongNoMoi.Location = new System.Drawing.Point(475, 370);
             this.labelTongNoMoi.Name = "labelTongNoMoi";
@@ -486,14 +486,14 @@ namespace GUI
             // 
             // butSave
             // 
-            this.butSave.BorderRadius = 8;
+            this.butSave.BorderRadius = 3;
             this.butSave.Cursor = System.Windows.Forms.Cursors.Hand;
             this.butSave.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
             this.butSave.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.butSave.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
             this.butSave.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butSave.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
-            this.butSave.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butSave.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
+            this.butSave.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butSave.ForeColor = System.Drawing.Color.White;
             this.butSave.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(175)))));
             this.butSave.Location = new System.Drawing.Point(305, 485);

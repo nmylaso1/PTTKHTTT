@@ -67,9 +67,9 @@ namespace GUI.UserControls
             this.butPhieuNhap.BackColor = System.Drawing.Color.Transparent;
             this.butPhieuNhap.BorderColor = System.Drawing.Color.Transparent;
             this.butPhieuNhap.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
-            this.butPhieuNhap.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butPhieuNhap.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butPhieuNhap.CheckedState.FillColor = System.Drawing.Color.Transparent;
-            this.butPhieuNhap.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butPhieuNhap.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butPhieuNhap.CustomBorderColor = System.Drawing.Color.Transparent;
             this.butPhieuNhap.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butPhieuNhap.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -78,7 +78,7 @@ namespace GUI.UserControls
             this.butPhieuNhap.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butPhieuNhap.Dock = System.Windows.Forms.DockStyle.Left;
             this.butPhieuNhap.FillColor = System.Drawing.Color.Transparent;
-            this.butPhieuNhap.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.butPhieuNhap.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.butPhieuNhap.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.butPhieuNhap.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.butPhieuNhap.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
@@ -95,9 +95,9 @@ namespace GUI.UserControls
             this.butTheLoai.BackColor = System.Drawing.Color.Transparent;
             this.butTheLoai.BorderColor = System.Drawing.Color.Transparent;
             this.butTheLoai.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
-            this.butTheLoai.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTheLoai.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butTheLoai.CheckedState.FillColor = System.Drawing.Color.Transparent;
-            this.butTheLoai.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTheLoai.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butTheLoai.CustomBorderColor = System.Drawing.Color.Transparent;
             this.butTheLoai.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butTheLoai.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -106,7 +106,7 @@ namespace GUI.UserControls
             this.butTheLoai.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butTheLoai.Dock = System.Windows.Forms.DockStyle.Left;
             this.butTheLoai.FillColor = System.Drawing.Color.Transparent;
-            this.butTheLoai.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.butTheLoai.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.butTheLoai.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.butTheLoai.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.butTheLoai.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
@@ -123,9 +123,9 @@ namespace GUI.UserControls
             this.butTacGia.BackColor = System.Drawing.Color.Transparent;
             this.butTacGia.BorderColor = System.Drawing.Color.Transparent;
             this.butTacGia.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
-            this.butTacGia.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTacGia.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butTacGia.CheckedState.FillColor = System.Drawing.Color.Transparent;
-            this.butTacGia.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTacGia.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butTacGia.CustomBorderColor = System.Drawing.Color.Transparent;
             this.butTacGia.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butTacGia.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -134,7 +134,7 @@ namespace GUI.UserControls
             this.butTacGia.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butTacGia.Dock = System.Windows.Forms.DockStyle.Left;
             this.butTacGia.FillColor = System.Drawing.Color.Transparent;
-            this.butTacGia.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.butTacGia.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.butTacGia.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.butTacGia.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.butTacGia.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
@@ -151,9 +151,9 @@ namespace GUI.UserControls
             this.butCuonsach.BackColor = System.Drawing.Color.Transparent;
             this.butCuonsach.BorderColor = System.Drawing.Color.Transparent;
             this.butCuonsach.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
-            this.butCuonsach.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butCuonsach.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butCuonsach.CheckedState.FillColor = System.Drawing.Color.Transparent;
-            this.butCuonsach.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butCuonsach.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butCuonsach.CustomBorderColor = System.Drawing.Color.Transparent;
             this.butCuonsach.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butCuonsach.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -162,7 +162,7 @@ namespace GUI.UserControls
             this.butCuonsach.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butCuonsach.Dock = System.Windows.Forms.DockStyle.Left;
             this.butCuonsach.FillColor = System.Drawing.Color.Transparent;
-            this.butCuonsach.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.butCuonsach.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.butCuonsach.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.butCuonsach.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.butCuonsach.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
@@ -179,9 +179,9 @@ namespace GUI.UserControls
             this.butSach.BackColor = System.Drawing.Color.Transparent;
             this.butSach.BorderColor = System.Drawing.Color.Transparent;
             this.butSach.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
-            this.butSach.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butSach.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butSach.CheckedState.FillColor = System.Drawing.Color.Transparent;
-            this.butSach.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butSach.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butSach.CustomBorderColor = System.Drawing.Color.Transparent;
             this.butSach.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butSach.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -190,7 +190,7 @@ namespace GUI.UserControls
             this.butSach.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butSach.Dock = System.Windows.Forms.DockStyle.Left;
             this.butSach.FillColor = System.Drawing.Color.Transparent;
-            this.butSach.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.butSach.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.butSach.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.butSach.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.butSach.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
@@ -216,9 +216,9 @@ namespace GUI.UserControls
             this.butTuaSach.BorderColor = System.Drawing.Color.Transparent;
             this.butTuaSach.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
             this.butTuaSach.Checked = true;
-            this.butTuaSach.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTuaSach.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butTuaSach.CheckedState.FillColor = System.Drawing.Color.Transparent;
-            this.butTuaSach.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTuaSach.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
             this.butTuaSach.CustomBorderColor = System.Drawing.Color.Transparent;
             this.butTuaSach.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butTuaSach.DisabledState.BorderColor = System.Drawing.Color.White;
@@ -227,7 +227,7 @@ namespace GUI.UserControls
             this.butTuaSach.DisabledState.ForeColor = System.Drawing.Color.DarkSlateBlue;
             this.butTuaSach.Dock = System.Windows.Forms.DockStyle.Left;
             this.butTuaSach.FillColor = System.Drawing.Color.Transparent;
-            this.butTuaSach.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
+            this.butTuaSach.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.5F, System.Drawing.FontStyle.Bold);
             this.butTuaSach.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
             this.butTuaSach.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.butTuaSach.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));

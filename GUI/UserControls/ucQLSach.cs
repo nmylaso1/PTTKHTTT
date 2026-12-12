@@ -1,4 +1,4 @@
-﻿using BUS;
+using BUS;
 using DTO;
 using System;
 using System.Collections.Generic;
@@ -48,6 +48,16 @@ namespace GUI.UserControls
             container.Controls.Add(ucphieuNhap);
         }
 
+        private void SetActiveTab(Siticone.Desktop.UI.WinForms.SiticoneButton activeBtn)
+        {
+            butTuaSach.Checked = (activeBtn == butTuaSach);
+            butSach.Checked = (activeBtn == butSach);
+            butCuonsach.Checked = (activeBtn == butCuonsach);
+            butTacGia.Checked = (activeBtn == butTacGia);
+            butTheLoai.Checked = (activeBtn == butTheLoai);
+            butPhieuNhap.Checked = (activeBtn == butPhieuNhap);
+        }
+
         /// <summary>
         /// Ham xu li khi chuyen sang tab Sach
         /// </summary>
@@ -55,10 +65,11 @@ namespace GUI.UserControls
         /// <param name="e"></param>
         private void butSach_Click(object sender, EventArgs e)
         {
+            SetActiveTab(butSach);
             // tim UC Sach va dem no len hien thi
             Control[] con = container.Controls.Find("sach", false);
             ucsach.Binding(BUSSach.Instance.GetAllSach());
-            con[0].BringToFront();
+            if (con.Length > 0) con[0].BringToFront();
         }
 
         /// <summary>
@@ -68,10 +79,11 @@ namespace GUI.UserControls
         /// <param name="e"></param>
         private void butTuaSach_Click(object sender, EventArgs e)
         {
+            SetActiveTab(butTuaSach);
             // tim UC Tua sach va dem no len hien thi
             Control[] con = container.Controls.Find("tuasach", false);
             uctuaSach.Binding(BUSTuaSach.Instance.GetAllTuaSach());
-            con[0].BringToFront();
+            if (con.Length > 0) con[0].BringToFront();
         }
 
         /// <summary>
@@ -81,30 +93,33 @@ namespace GUI.UserControls
         /// <param name="e"></param>
         private void butCuonsach_Click_1(object sender, EventArgs e)
         {
+            SetActiveTab(butCuonsach);
             Control[] con = container.Controls.Find("cuonsach", false);
             uccuonSach.Binding(BUSCuonSach.Instance.GetAllCuonSach());
-            con[0].BringToFront();
-            //con[0].
+            if (con.Length > 0) con[0].BringToFront();
         }
 
         private void butTacGia_Click(object sender, EventArgs e)
         {
+            SetActiveTab(butTacGia);
             Control[] con = container.Controls.Find("tacgia", false);
             uctacGia.Binding();
-            con[0].BringToFront();
+            if (con.Length > 0) con[0].BringToFront();
         }
 
         private void butTheLoai_Click(object sender, EventArgs e)
         {
+            SetActiveTab(butTheLoai);
             Control[] con = container.Controls.Find("theloai", false);
-            con[0].BringToFront();
+            if (con.Length > 0) con[0].BringToFront();
         }
 
         private void butPhieuNhap_Click(object sender, EventArgs e)
         {
+            SetActiveTab(butPhieuNhap);
             Control[] con = container.Controls.Find("phieunhap", false);
             ucphieuNhap.Binding(BUSPhieuNhap.Instance.GetAllPhieuNhap());
-            con[0].BringToFront();
+            if (con.Length > 0) con[0].BringToFront();
         }
     }
 }

@@ -1,4 +1,4 @@
-﻿using BUS;
+using BUS;
 using DTO;
 using System;
 using System.Collections.Generic;
@@ -19,90 +19,120 @@ namespace GUI
             InitializeComponent();
             init();
         }
+
         private DOCGIA DocGia;
+        private int TienThu;
+
         private void init()
         {
             TienThu = 0;
             dateNgayLap.Value = DateTime.Now.Date;
-            comboDocGia.DataSource = BUSDocGia.Instance.GetAllDocGia();
-            comboDocGia.ValueMember= "ID";
-            comboDocGia.DisplayMember= "MaDocGia";
-            comboDocGia.SelectedIndex = 0;
-            DocGia = BUSDocGia.Instance.GetDocGia(Convert.ToInt32(comboDocGia.SelectedValue));
-            labelNoHienTai.Text = DocGia.TongNoHienTai.ToString();
+            List<DOCGIA> docGiaList = BUSDocGia.Instance.GetAllDocGia();
+            foreach (var dg in docGiaList)
+            {
+                dg.MaDocGia = dg.MaDocGia + " - " + dg.TenDocGia;
+            }
+            comboDocGia.DataSource = docGiaList;
+            comboDocGia.ValueMember = "ID";
+            comboDocGia.DisplayMember = "MaDocGia";
+            if (comboDocGia.Items.Count > 0)
+            {
+                comboDocGia.SelectedIndex = 0;
+                DocGia = BUSDocGia.Instance.GetDocGia(Convert.ToInt32(comboDocGia.SelectedValue));
+                if (DocGia != null)
+                {
+                    labelNoHienTai.Text = DocGia.TongNoHienTai.ToString("N0") + " VNĐ";
+                    labelNoMoi.Text = DocGia.TongNoHienTai.ToString("N0") + " VNĐ";
+                }
+            }
         }
-        private int TienThu;
+
         private void siticoneTextBox5_TextChanged(object sender, EventArgs e)
         {
-            if (textTienThu.Text == "")
+            if (DocGia == null) return;
+            if (string.IsNullOrWhiteSpace(textTienThu.Text))
             {
-                labelNoMoi.Text = "";
+                labelNoMoi.Text = DocGia.TongNoHienTai.ToString("N0") + " VNĐ";
                 return;
             }
             try 
             {
                 TienThu = Convert.ToInt32(textTienThu.Text);
-                Console.WriteLine("TienThu");
-                Console.WriteLine(TienThu);
             }
             catch
             {
                 textTienThu.Text = "";
-                MessageBox.Show("Số tiền thu sai format", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Số tiền thu sai định dạng (chỉ nhập số)", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+            if (TienThu <= 0)
+            {
+                labelNoMoi.Text = DocGia.TongNoHienTai.ToString("N0") + " VNĐ";
                 return;
             }
             THAMSO thamso = BUSThamSo.Instance.GetAllThamSo();
-            if(thamso.AD_QDKTTienThu == 1 && TienThu > DocGia.TongNoHienTai)
+            if (thamso.AD_QDKTTienThu == 1 && TienThu > DocGia.TongNoHienTai)
             {
                 textTienThu.Text = "";
-                MessageBox.Show("Số tiền thu vượt quá quy định", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                labelNoMoi.Text = labelNoHienTai.Text;
+                MessageBox.Show("Số tiền thu không được vượt quá số tiền độc giả đang nợ theo quy định thư viện!", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                labelNoMoi.Text = DocGia.TongNoHienTai.ToString("N0") + " VNĐ";
                 return;
             }
-            labelNoMoi.Text = ((int)DocGia.TongNoHienTai - (int)TienThu).ToString();
-            
+            int noMoi = (int)DocGia.TongNoHienTai - TienThu;
+            labelNoMoi.Text = (noMoi >= 0 ? noMoi : 0).ToString("N0") + " VNĐ";
         }
 
         private void butLogin_Click(object sender, EventArgs e)
         {
-            if(textTienThu.Text == "")
+            if (DocGia == null)
             {
-                MessageBox.Show("Chưa nhập số tiền thu", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error); ;
-                return;
+                MessageBox.Show("Vui lòng chọn độc giả", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-            TienThu = Convert.ToInt32(textTienThu.Text);
-            //Console.WriteLine("Bf: ",TienThu);
-            if (dateNgayLap.Value > DateTime.Now.Date || dateNgayLap.Value.Date < DocGia.NgayLapThe)
+            if (string.IsNullOrWhiteSpace(textTienThu.Text))
             {
-                MessageBox.Show("Ngày lập không hợp lệ", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error); ;
+                MessageBox.Show("Chưa nhập số tiền thu", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-            Console.WriteLine(TienThu);
+            try
+            {
+                TienThu = Convert.ToInt32(textTienThu.Text);
+            }
+            catch
+            {
+                MessageBox.Show("Số tiền thu sai định dạng", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+            if (TienThu <= 0)
+            {
+                MessageBox.Show("Số tiền thu phải lớn hơn 0", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            if (dateNgayLap.Value.Date > DateTime.Now.Date || dateNgayLap.Value.Date < DocGia.NgayLapThe.Date)
+            {
+                MessageBox.Show("Ngày lập không hợp lệ (không được lớn hơn ngày hiện tại và không được trước ngày lập thẻ)", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
             string err = BUSPhieuThu.Instance.AddPhieuThu(DocGia.ID, TienThu, dateNgayLap.Value.Date);
-            //Console.WriteLine("Tien thu: ");
-            //Console.WriteLine((int)TienThu);
-            if(err !="")
+            if (!string.IsNullOrEmpty(err))
             {
-                MessageBox.Show(err);
+                MessageBox.Show(err, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
-            /*err = BUSDocGia.Instance.UpdTongNo((int)DocGia.ID, (int)DocGia.TongNoHienTai - TienThu);
-            if (err != "")
-            {
-                MessageBox.Show(err);
-                return;
-            }*/
-            MessageBox.Show("Thêm phiếu thu thành công", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("Lập phiếu thu tiền phạt thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
             this.Close();
         }
 
         private void comboDocGia_SelectedIndexChanged(object sender, EventArgs e)
         {
+            if (comboDocGia.SelectedValue == null) return;
             DocGia = BUSDocGia.Instance.GetDocGia(Convert.ToInt32(comboDocGia.SelectedValue));
-            labelNoHienTai.Text = DocGia.TongNoHienTai.ToString();
+            if (DocGia != null)
+            {
+                labelNoHienTai.Text = DocGia.TongNoHienTai.ToString("N0") + " VNĐ";
+                labelNoMoi.Text = DocGia.TongNoHienTai.ToString("N0") + " VNĐ";
+            }
             TienThu = 0;
-            labelNoMoi.Text = "";
             textTienThu.Text = "";
         }
     }

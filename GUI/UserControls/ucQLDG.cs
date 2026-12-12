@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -42,9 +42,11 @@ namespace GUI.UserControls
         /// <param name="e"></param>
         private void butDocGia_Click(object sender, EventArgs e)
         {
+            butDocGia.Checked = true;
+            butLoaiDG.Checked = false;
             // tim UC DocGia va dem no len hien thi
             Control[] con = container.Controls.Find("docgia", false);
-            con[0].BringToFront();
+            if (con.Length > 0) con[0].BringToFront();
         }
 
         /// <summary>
@@ -54,9 +56,11 @@ namespace GUI.UserControls
         /// <param name="e"></param>
         private void butLoaiDG_Click(object sender, EventArgs e)
         {
+            butLoaiDG.Checked = true;
+            butDocGia.Checked = false;
             // tim UC LoaiDG va dem no len hien thi
             Control[] con = container.Controls.Find("loaidg", false);
-            con[0].BringToFront();
+            if (con.Length > 0) con[0].BringToFront();
         }
     }
 }

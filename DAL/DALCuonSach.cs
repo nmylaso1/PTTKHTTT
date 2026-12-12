@@ -1,4 +1,4 @@
-﻿using DTO;
+using DTO;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -41,7 +41,7 @@ namespace DAL
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.InnerException.ToString());
+                Console.WriteLine(ex.ToString());
                 return false;
             }
         }
@@ -103,7 +103,7 @@ namespace DAL
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.InnerException.ToString());
+                Console.WriteLine(ex.ToString());
                 return false;
             }
         }

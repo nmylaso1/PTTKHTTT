@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -37,9 +37,11 @@ namespace GUI.UserControls
         /// <param name="e"></param>
         private void butTheLoai_Click(object sender, EventArgs e)
         {
+            butTheLoai.Checked = true;
+            butTraTre.Checked = false;
             // tim UC MuonTheoTheLoai va dem no len hien thi
             Control[] con = container.Controls.Find("theloai", false);
-            con[0].BringToFront();
+            if (con.Length > 0) con[0].BringToFront();
         }
 
         /// <summary>
@@ -49,9 +51,11 @@ namespace GUI.UserControls
         /// <param name="e"></param>
         private void butTraTre_Click(object sender, EventArgs e)
         {
+            butTraTre.Checked = true;
+            butTheLoai.Checked = false;
             // tim UC SachTraTre va dem no len hien thi
             Control[] con = container.Controls.Find("tratre", false);
-            con[0].BringToFront();
+            if (con.Length > 0) con[0].BringToFront();
         }
     }
 }

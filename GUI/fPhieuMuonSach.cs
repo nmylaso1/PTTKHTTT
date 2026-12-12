@@ -1,4 +1,4 @@
-﻿using BUS;
+using BUS;
 using DTO;
 using System;
 using System.Collections.Generic;
@@ -42,7 +42,7 @@ namespace GUI
             { 
             DOCGIA docgia = BUSDocGia.Instance.GetDocGia(Convert.ToInt32(comboDocGia.SelectedValue));
             labelHoTen.Text = "Họ tên: " + docgia.TenDocGia;
-            labelTongNoHienTai.Text = "Tổng nợ hiện tại: " + docgia.TongNoHienTai.ToString();
+            labelTongNoHienTai.Text = "Tổng nợ hiện tại: " + ((int)docgia.TongNoHienTai).ToString("N0") + " VNĐ";
 
             THAMSO thamso = BUSThamSo.Instance.GetAllThamSo();
             NgayMuon = dateNgayMuon.Value.Date;
@@ -100,7 +100,7 @@ namespace GUI
             if (docgia == null) return;
            
             labelHoTen.Text = "Họ tên: " + docgia.TenDocGia;
-            labelTongNoHienTai.Text = "Tổng nợ hiện tại: " + docgia.TongNoHienTai.ToString();
+            labelTongNoHienTai.Text = "Tổng nợ hiện tại: " + ((int)docgia.TongNoHienTai).ToString("N0") + " VNĐ";
         }
 
         private void comboCuonSach_SelectedIndexChanged(object sender, EventArgs e)

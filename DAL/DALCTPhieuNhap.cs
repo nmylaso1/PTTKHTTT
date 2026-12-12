@@ -1,4 +1,4 @@
-﻿using DTO;
+using DTO;
 using System;
 using System.Collections.Generic;
 using System.Data.Entity.Migrations.Model;
@@ -44,9 +44,9 @@ namespace DAL
                 var ct = new CT_PHIEUNHAP
                 {
                     SoPhieuNhap = soPhieu,
-                    PHIEUNHAPSACH = DALPhieuNhapSach.Instance.GetPhieuById(soPhieu),
+                    PHIEUNHAPSACH = phieu,
                     idSach = idSach,
-                    SACH = DALSach.Instance.GetSachById(idSach),
+                    SACH = sach,
                     DonGia = donGia,
                     SoLuongNhap = soLuongNhap,
                     ThanhTien = donGia * soLuongNhap
@@ -64,7 +64,7 @@ namespace DAL
             }
             catch (Exception ex)
             {
-                Console.WriteLine(ex.InnerException.ToString());
+                Console.WriteLine(ex.ToString());
                 return false;
             }
         }

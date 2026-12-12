@@ -1,4 +1,4 @@
-﻿using GUI.UserControls;
+using GUI.UserControls;
 using System.Windows.Forms;
 
 namespace GUI
@@ -49,6 +49,7 @@ namespace GUI
             this.tabAccount = new System.Windows.Forms.TabPage();
             this.tabTDQD = new System.Windows.Forms.TabPage();
             this.siticonePictureBox1 = new Siticone.Desktop.UI.WinForms.SiticonePictureBox();
+            this.lblSubTitleTop = new System.Windows.Forms.Label();
             this.topPanel.SuspendLayout();
             this.tabControl.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.siticonePictureBox1)).BeginInit();
@@ -76,20 +77,21 @@ namespace GUI
             // 
             // topPanel
             // 
-            this.topPanel.BackColor = System.Drawing.Color.White;
+            this.topPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
             this.topPanel.Controls.Add(this.siticonePictureBox1);
             this.topPanel.Controls.Add(this.label2);
+            this.topPanel.Controls.Add(this.lblSubTitleTop);
             this.topPanel.Controls.Add(this.exitControlBox);
             this.topPanel.Controls.Add(this.siticoneControlBox1);
-            this.topPanel.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
-            this.topPanel.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 2);
+            this.topPanel.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(10)))), ((int)(((byte)(36)))), ((int)(((byte)(82)))));
+            this.topPanel.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 1);
             this.topPanel.Dock = System.Windows.Forms.DockStyle.Top;
-            this.topPanel.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
+            this.topPanel.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
             this.topPanel.ForeColor = System.Drawing.Color.White;
             this.topPanel.Location = new System.Drawing.Point(0, 0);
             this.topPanel.Margin = new System.Windows.Forms.Padding(4, 2, 4, 2);
             this.topPanel.Name = "topPanel";
-            this.topPanel.Size = new System.Drawing.Size(1235, 70);
+            this.topPanel.Size = new System.Drawing.Size(1235, 90);
             this.topPanel.TabIndex = 1;
             // 
             // siticoneControlBox1
@@ -100,10 +102,10 @@ namespace GUI
             this.siticoneControlBox1.FillColor = System.Drawing.Color.Transparent;
             this.siticoneControlBox1.ForeColor = System.Drawing.SystemColors.ControlText;
             this.siticoneControlBox1.IconColor = System.Drawing.Color.White;
-            this.siticoneControlBox1.Location = new System.Drawing.Point(1089, 0);
+            this.siticoneControlBox1.Location = new System.Drawing.Point(1105, 0);
             this.siticoneControlBox1.Margin = new System.Windows.Forms.Padding(4, 2, 4, 2);
             this.siticoneControlBox1.Name = "siticoneControlBox1";
-            this.siticoneControlBox1.Size = new System.Drawing.Size(75, 71);
+            this.siticoneControlBox1.Size = new System.Drawing.Size(65, 90);
             this.siticoneControlBox1.TabIndex = 0;
             // 
             // exitControlBox
@@ -114,10 +116,10 @@ namespace GUI
             this.exitControlBox.FillColor = System.Drawing.Color.Transparent;
             this.exitControlBox.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.exitControlBox.IconColor = System.Drawing.Color.White;
-            this.exitControlBox.Location = new System.Drawing.Point(1163, 0);
+            this.exitControlBox.Location = new System.Drawing.Point(1170, 0);
             this.exitControlBox.Margin = new System.Windows.Forms.Padding(4, 2, 4, 2);
             this.exitControlBox.Name = "exitControlBox";
-            this.exitControlBox.Size = new System.Drawing.Size(73, 71);
+            this.exitControlBox.Size = new System.Drawing.Size(65, 90);
             this.exitControlBox.TabIndex = 0;
             this.exitControlBox.Click += new System.EventHandler(this.exitControlBox_Click);
             // 
@@ -125,14 +127,25 @@ namespace GUI
             // 
             this.label2.AutoSize = true;
             this.label2.BackColor = System.Drawing.Color.Transparent;
-            this.label2.Font = new System.Drawing.Font("Bahnschrift SemiCondensed", 25.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.White;
-            this.label2.Location = new System.Drawing.Point(186, 9);
+            this.label2.Location = new System.Drawing.Point(205, 17);
             this.label2.Name = "label2";
-            this.label2.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.label2.Size = new System.Drawing.Size(292, 52);
+            this.label2.Size = new System.Drawing.Size(265, 41);
             this.label2.TabIndex = 4;
             this.label2.Text = "HCMUE LIBRARY";
+            // 
+            // lblSubTitleTop
+            // 
+            this.lblSubTitleTop.AutoSize = true;
+            this.lblSubTitleTop.BackColor = System.Drawing.Color.Transparent;
+            this.lblSubTitleTop.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblSubTitleTop.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(191)))), ((int)(((byte)(219)))), ((int)(((byte)(254)))));
+            this.lblSubTitleTop.Location = new System.Drawing.Point(207, 55);
+            this.lblSubTitleTop.Name = "lblSubTitleTop";
+            this.lblSubTitleTop.Size = new System.Drawing.Size(296, 21);
+            this.lblSubTitleTop.TabIndex = 5;
+            this.lblSubTitleTop.Text = "Hệ thống Quản lý và Lưu thông Thư viện";
             // 
             // tabQLND
             // 
@@ -192,28 +205,28 @@ namespace GUI
             this.tabControl.Padding = new System.Drawing.Point(0, 0);
             this.tabControl.SelectedIndex = 0;
             this.tabControl.Size = new System.Drawing.Size(1235, 737);
-            this.tabControl.TabButtonHoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
-            this.tabControl.TabButtonHoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
+            this.tabControl.TabButtonHoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(125)))));
+            this.tabControl.TabButtonHoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(125)))));
             this.tabControl.TabButtonHoverState.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tabControl.TabButtonHoverState.ForeColor = System.Drawing.Color.DarkSlateBlue;
-            this.tabControl.TabButtonHoverState.InnerColor = System.Drawing.Color.SlateBlue;
+            this.tabControl.TabButtonHoverState.ForeColor = System.Drawing.Color.White;
+            this.tabControl.TabButtonHoverState.InnerColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
             this.tabControl.TabButtonIdleState.BorderColor = System.Drawing.Color.Transparent;
             this.tabControl.TabButtonIdleState.FillColor = System.Drawing.Color.Transparent;
             this.tabControl.TabButtonIdleState.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tabControl.TabButtonIdleState.ForeColor = System.Drawing.Color.White;
-            this.tabControl.TabButtonIdleState.InnerColor = System.Drawing.Color.SlateBlue;
+            this.tabControl.TabButtonIdleState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(191)))), ((int)(((byte)(219)))), ((int)(((byte)(254)))));
+            this.tabControl.TabButtonIdleState.InnerColor = System.Drawing.Color.Transparent;
             this.tabControl.TabButtonImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.tabControl.TabButtonImageOffset = new System.Drawing.Point(10, 0);
-            this.tabControl.TabButtonSelectedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(241)))), ((int)(((byte)(255)))));
-            this.tabControl.TabButtonSelectedState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(241)))), ((int)(((byte)(255)))));
+            this.tabControl.TabButtonSelectedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.tabControl.TabButtonSelectedState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
             this.tabControl.TabButtonSelectedState.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tabControl.TabButtonSelectedState.ForeColor = System.Drawing.Color.SlateBlue;
-            this.tabControl.TabButtonSelectedState.InnerColor = System.Drawing.Color.White;
+            this.tabControl.TabButtonSelectedState.ForeColor = System.Drawing.Color.White;
+            this.tabControl.TabButtonSelectedState.InnerColor = System.Drawing.Color.FromArgb(((int)(((byte)(147)))), ((int)(((byte)(197)))), ((int)(((byte)(253)))));
             this.tabControl.TabButtonSize = new System.Drawing.Size(270, 110);
             this.tabControl.TabButtonTextAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.tabControl.TabButtonTextOffset = new System.Drawing.Point(10, 0);
             this.tabControl.TabIndex = 2;
-            this.tabControl.TabMenuBackColor = System.Drawing.Color.LightGray;
+            this.tabControl.TabMenuBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(10)))), ((int)(((byte)(36)))), ((int)(((byte)(82)))));
             // 
             // tabQLMT
             // 
@@ -253,7 +266,7 @@ namespace GUI
             // 
             // tabAccount
             // 
-            this.tabAccount.BackColor = System.Drawing.Color.White;
+            this.tabAccount.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(246)))), ((int)(((byte)(251)))));
             this.tabAccount.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.tabAccount.ImageIndex = 1;
             this.tabAccount.Location = new System.Drawing.Point(544, 4);
@@ -280,9 +293,9 @@ namespace GUI
             this.siticonePictureBox1.BackColor = System.Drawing.Color.Transparent;
             this.siticonePictureBox1.Image = global::GUI.Properties.Resources.Logo_Trường_Đại_học_Sư_phạm_Thành_phố_Hồ_Chí_Minh3;
             this.siticonePictureBox1.ImageRotate = 0F;
-            this.siticonePictureBox1.Location = new System.Drawing.Point(12, 3);
+            this.siticonePictureBox1.Location = new System.Drawing.Point(18, 12);
             this.siticonePictureBox1.Name = "siticonePictureBox1";
-            this.siticonePictureBox1.Size = new System.Drawing.Size(178, 63);
+            this.siticonePictureBox1.Size = new System.Drawing.Size(175, 66);
             this.siticonePictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.siticonePictureBox1.TabIndex = 75;
             this.siticonePictureBox1.TabStop = false;
@@ -323,6 +336,7 @@ namespace GUI
         private ImageList iconList;
         private Siticone.Desktop.UI.WinForms.SiticonePanel topPanel;
         private Label label2;
+        private Label lblSubTitleTop;
         private Siticone.Desktop.UI.WinForms.SiticoneControlBox exitControlBox;
         private Siticone.Desktop.UI.WinForms.SiticoneControlBox siticoneControlBox1;
         private Siticone.Desktop.UI.WinForms.SiticoneTabControl tabControl;

@@ -1,4 +1,4 @@
-﻿using DTO;
+using DTO;
 using System;
 using System.Collections.Generic;
 using System.Collections.Specialized;
@@ -123,8 +123,9 @@ namespace DAL
                 QLTVDb.Instance.SaveChanges();
                 return true;
             }
-            catch 
+            catch (Exception ex)
             { 
+                Console.WriteLine(ex.ToString());
                 return false; 
             }
         }

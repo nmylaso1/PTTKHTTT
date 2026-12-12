@@ -1,4 +1,4 @@
-﻿using BUS;
+using BUS;
 using DTO;
 using GUI;
 using System;
@@ -77,7 +77,18 @@ namespace GUI
 
         private void txtUsername_TextChanged(object sender, EventArgs e)
         {
+            // Ẩn placeholder khi đang gõ, hiện lại khi xoá hết
+            txtUsername.PlaceholderText = string.IsNullOrEmpty(txtUsername.Text)
+                ? "Nhập tên đăng nhập hoặc mã độc giả"
+                : "";
+        }
 
+        private void txtUserpwd_TextChanged(object sender, EventArgs e)
+        {
+            // Ẩn placeholder khi đang gõ, hiện lại khi xoá hết
+            txtUserpwd.PlaceholderText = string.IsNullOrEmpty(txtUserpwd.Text)
+                ? "Nhập mật khẩu"
+                : "";
         }
     }
 }

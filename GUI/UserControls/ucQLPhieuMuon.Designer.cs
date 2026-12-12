@@ -1,4 +1,4 @@
-﻿using System.Windows.Forms;
+using System.Windows.Forms;
 
 namespace GUI.UserControls
 {
@@ -34,13 +34,8 @@ namespace GUI.UserControls
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
-            this.siticonePanel1 = new Siticone.Desktop.UI.WinForms.SiticonePanel();
-            this.butFil = new Siticone.Desktop.UI.WinForms.SiticoneButton();
-            this.comboTinhTrang = new Siticone.Desktop.UI.WinForms.SiticoneComboBox();
-            this.butFind = new Siticone.Desktop.UI.WinForms.SiticoneButton();
-            this.txtFind = new Siticone.Desktop.UI.WinForms.SiticoneTextBox();
-            this.butRefresh = new Siticone.Desktop.UI.WinForms.SiticoneImageButton();
-            this.butAdd = new Siticone.Desktop.UI.WinForms.SiticoneButton();
+            this.parentPanel = new Siticone.Desktop.UI.WinForms.SiticonePanel();
+            this.cardPanel = new Siticone.Desktop.UI.WinForms.SiticonePanel();
             this.PhieuMuonGrid = new Siticone.Desktop.UI.WinForms.SiticoneDataGridView();
             this.isChosen = new System.Windows.Forms.DataGridViewCheckBoxColumn();
             this.SoPhieuMuon = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -52,11 +47,105 @@ namespace GUI.UserControls
             this.NgayTra = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.SoTienPhat = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Edit = new System.Windows.Forms.DataGridViewImageColumn();
+            this.siticonePanel1 = new Siticone.Desktop.UI.WinForms.SiticonePanel();
+            this.butFil = new Siticone.Desktop.UI.WinForms.SiticoneButton();
+            this.comboTinhTrang = new Siticone.Desktop.UI.WinForms.SiticoneComboBox();
+            this.butFind = new Siticone.Desktop.UI.WinForms.SiticoneButton();
+            this.txtFind = new Siticone.Desktop.UI.WinForms.SiticoneTextBox();
+            this.butRefresh = new Siticone.Desktop.UI.WinForms.SiticoneImageButton();
+            this.butAdd = new Siticone.Desktop.UI.WinForms.SiticoneButton();
+            this.pnlHeader = new System.Windows.Forms.Panel();
+            this.lblHeaderDesc = new System.Windows.Forms.Label();
+            this.lblHeaderTitle = new System.Windows.Forms.Label();
+            this.lblBreadcrumb = new System.Windows.Forms.Label();
             this.pHIEUMUONTRABindingSource = new System.Windows.Forms.BindingSource(this.components);
-            this.siticonePanel1.SuspendLayout();
+            this.parentPanel.SuspendLayout();
+            this.cardPanel.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.PhieuMuonGrid)).BeginInit();
+            this.siticonePanel1.SuspendLayout();
+            this.pnlHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pHIEUMUONTRABindingSource)).BeginInit();
             this.SuspendLayout();
+            // 
+            // parentPanel
+            // 
+            this.parentPanel.AutoScroll = true;
+            this.parentPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.parentPanel.Controls.Add(this.cardPanel);
+            this.parentPanel.Controls.Add(this.pnlHeader);
+            this.parentPanel.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.parentPanel.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.parentPanel.Location = new System.Drawing.Point(0, 0);
+            this.parentPanel.Margin = new System.Windows.Forms.Padding(0);
+            this.parentPanel.Name = "parentPanel";
+            this.parentPanel.Padding = new System.Windows.Forms.Padding(28, 16, 28, 24);
+            this.parentPanel.Size = new System.Drawing.Size(1100, 750);
+            this.parentPanel.TabIndex = 6;
+            // 
+            // pnlHeader
+            // 
+            this.pnlHeader.BackColor = System.Drawing.Color.Transparent;
+            this.pnlHeader.Controls.Add(this.lblHeaderDesc);
+            this.pnlHeader.Controls.Add(this.lblHeaderTitle);
+            this.pnlHeader.Controls.Add(this.lblBreadcrumb);
+            this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlHeader.Location = new System.Drawing.Point(28, 16);
+            this.pnlHeader.Name = "pnlHeader";
+            this.pnlHeader.Size = new System.Drawing.Size(1044, 72);
+            this.pnlHeader.TabIndex = 0;
+            // 
+            // lblBreadcrumb
+            // 
+            this.lblBreadcrumb.AutoSize = true;
+            this.lblBreadcrumb.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
+            this.lblBreadcrumb.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
+            this.lblBreadcrumb.Location = new System.Drawing.Point(2, 2);
+            this.lblBreadcrumb.Name = "lblBreadcrumb";
+            this.lblBreadcrumb.Size = new System.Drawing.Size(326, 19);
+            this.lblBreadcrumb.TabIndex = 0;
+            this.lblBreadcrumb.Text = "HỆ THỐNG THƯ VIỆN HCMUE  /  MƯỢN TRẢ SÁCH";
+            this.lblBreadcrumb.UseMnemonic = false;
+            // 
+            // lblHeaderTitle
+            // 
+            this.lblHeaderTitle.AutoSize = true;
+            this.lblHeaderTitle.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold);
+            this.lblHeaderTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this.lblHeaderTitle.Location = new System.Drawing.Point(0, 20);
+            this.lblHeaderTitle.Name = "lblHeaderTitle";
+            this.lblHeaderTitle.Size = new System.Drawing.Size(395, 41);
+            this.lblHeaderTitle.TabIndex = 1;
+            this.lblHeaderTitle.Text = "Danh Sách Phiếu Mượn Trả";
+            this.lblHeaderTitle.UseMnemonic = false;
+            // 
+            // lblHeaderDesc
+            // 
+            this.lblHeaderDesc.AutoSize = true;
+            this.lblHeaderDesc.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.lblHeaderDesc.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
+            this.lblHeaderDesc.Location = new System.Drawing.Point(405, 34);
+            this.lblHeaderDesc.Name = "lblHeaderDesc";
+            this.lblHeaderDesc.Size = new System.Drawing.Size(430, 21);
+            this.lblHeaderDesc.TabIndex = 2;
+            this.lblHeaderDesc.Text = "•  Theo dõi mượn trả, kiểm soát hạn trả và tiền phạt sách";
+            this.lblHeaderDesc.UseMnemonic = false;
+            // 
+            // cardPanel
+            // 
+            this.cardPanel.BackColor = System.Drawing.Color.Transparent;
+            this.cardPanel.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
+            this.cardPanel.BorderRadius = 14;
+            this.cardPanel.BorderThickness = 1;
+            this.cardPanel.Controls.Add(this.PhieuMuonGrid);
+            this.cardPanel.Controls.Add(this.siticonePanel1);
+            this.cardPanel.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.cardPanel.FillColor = System.Drawing.Color.White;
+            this.cardPanel.Location = new System.Drawing.Point(28, 88);
+            this.cardPanel.Margin = new System.Windows.Forms.Padding(0);
+            this.cardPanel.Name = "cardPanel";
+            this.cardPanel.Padding = new System.Windows.Forms.Padding(16);
+            this.cardPanel.Size = new System.Drawing.Size(1044, 638);
+            this.cardPanel.TabIndex = 1;
             // 
             // siticonePanel1
             // 
@@ -67,157 +156,157 @@ namespace GUI.UserControls
             this.siticonePanel1.Controls.Add(this.butRefresh);
             this.siticonePanel1.Controls.Add(this.butAdd);
             this.siticonePanel1.Dock = System.Windows.Forms.DockStyle.Top;
-            this.siticonePanel1.Location = new System.Drawing.Point(0, 0);
+            this.siticonePanel1.Location = new System.Drawing.Point(16, 16);
             this.siticonePanel1.Name = "siticonePanel1";
-            this.siticonePanel1.Size = new System.Drawing.Size(997, 124);
+            this.siticonePanel1.Size = new System.Drawing.Size(1012, 54);
             this.siticonePanel1.TabIndex = 0;
             // 
-            // butFil
+            // butAdd
             // 
-            this.butFil.AutoRoundedCorners = true;
-            this.butFil.BorderRadius = 10;
-            this.butFil.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butFil.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butFil.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butFil.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butFil.FillColor = System.Drawing.Color.SlateBlue;
-            this.butFil.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butFil.ForeColor = System.Drawing.Color.White;
-            this.butFil.Image = global::GUI.Properties.Resources.search_icon;
-            this.butFil.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.butFil.ImageOffset = new System.Drawing.Point(3, 0);
-            this.butFil.Location = new System.Drawing.Point(780, 77);
-            this.butFil.Name = "butFil";
-            this.butFil.Size = new System.Drawing.Size(142, 23);
-            this.butFil.TabIndex = 23;
-            this.butFil.Text = "Lọc tình trạng";
-            this.butFil.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.butFil.TextOffset = new System.Drawing.Point(3, 0);
-            this.butFil.Click += new System.EventHandler(this.butFil_Click);
+            this.butAdd.BorderRadius = 8;
+            this.butAdd.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.butAdd.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butAdd.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butAdd.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butAdd.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butAdd.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.butAdd.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.butAdd.ForeColor = System.Drawing.Color.White;
+            this.butAdd.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
+            this.butAdd.Image = global::GUI.Properties.Resources.Plus_icon;
+            this.butAdd.ImageOffset = new System.Drawing.Point(-2, 0);
+            this.butAdd.ImageSize = new System.Drawing.Size(14, 14);
+            this.butAdd.Location = new System.Drawing.Point(0, 6);
+            this.butAdd.Name = "butAdd";
+            this.butAdd.Size = new System.Drawing.Size(145, 40);
+            this.butAdd.TabIndex = 6;
+            this.butAdd.Text = "Thêm Phiếu";
+            this.butAdd.Click += new System.EventHandler(this.butAdd_Click);
             // 
-            // comboTinhTrang
+            // butRefresh
             // 
-            this.comboTinhTrang.AutoRoundedCorners = true;
-            this.comboTinhTrang.BackColor = System.Drawing.Color.Transparent;
-            this.comboTinhTrang.BorderRadius = 17;
-            this.comboTinhTrang.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
-            this.comboTinhTrang.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.comboTinhTrang.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.comboTinhTrang.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.comboTinhTrang.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.comboTinhTrang.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
-            this.comboTinhTrang.ItemHeight = 30;
-            this.comboTinhTrang.Location = new System.Drawing.Point(486, 75);
-            this.comboTinhTrang.Name = "comboTinhTrang";
-            this.comboTinhTrang.Size = new System.Drawing.Size(288, 36);
-            this.comboTinhTrang.TabIndex = 22;
-            // 
-            // butFind
-            // 
-            this.butFind.AutoRoundedCorners = true;
-            this.butFind.BorderRadius = 10;
-            this.butFind.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butFind.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butFind.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butFind.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butFind.FillColor = System.Drawing.Color.SlateBlue;
-            this.butFind.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butFind.ForeColor = System.Drawing.Color.White;
-            this.butFind.Image = global::GUI.Properties.Resources.search_icon;
-            this.butFind.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.butFind.ImageOffset = new System.Drawing.Point(3, 0);
-            this.butFind.Location = new System.Drawing.Point(780, 48);
-            this.butFind.Name = "butFind";
-            this.butFind.Size = new System.Drawing.Size(142, 23);
-            this.butFind.TabIndex = 20;
-            this.butFind.Text = "Tìm kiếm";
-            this.butFind.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.butFind.TextOffset = new System.Drawing.Point(3, 0);
-            this.butFind.Click += new System.EventHandler(this.butFind_Click);
+            this.butRefresh.CheckedState.ImageSize = new System.Drawing.Size(20, 20);
+            this.butRefresh.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.butRefresh.HoverState.ImageSize = new System.Drawing.Size(22, 22);
+            this.butRefresh.Image = global::GUI.Properties.Resources.phieumuontra;
+            this.butRefresh.ImageOffset = new System.Drawing.Point(0, 0);
+            this.butRefresh.ImageRotate = 0F;
+            this.butRefresh.ImageSize = new System.Drawing.Size(20, 20);
+            this.butRefresh.Location = new System.Drawing.Point(155, 6);
+            this.butRefresh.Name = "butRefresh";
+            this.butRefresh.PressedState.ImageSize = new System.Drawing.Size(20, 20);
+            this.butRefresh.Size = new System.Drawing.Size(40, 40);
+            this.butRefresh.TabIndex = 9;
+            this.butRefresh.Click += new System.EventHandler(this.butRefresh_Click);
             // 
             // txtFind
             // 
-            this.txtFind.AutoRoundedCorners = true;
-            this.txtFind.BorderRadius = 10;
+            this.txtFind.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtFind.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this.txtFind.BorderRadius = 8;
             this.txtFind.Cursor = System.Windows.Forms.Cursors.IBeam;
             this.txtFind.DefaultText = "";
             this.txtFind.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
             this.txtFind.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
             this.txtFind.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
             this.txtFind.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.txtFind.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtFind.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtFind.ForeColor = System.Drawing.Color.DarkSlateBlue;
-            this.txtFind.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtFind.Location = new System.Drawing.Point(486, 48);
-            this.txtFind.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtFind.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.txtFind.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.txtFind.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this.txtFind.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.txtFind.Location = new System.Drawing.Point(298, 6);
             this.txtFind.Name = "txtFind";
             this.txtFind.PasswordChar = '\0';
-            this.txtFind.PlaceholderForeColor = System.Drawing.Color.Gray;
-            this.txtFind.PlaceholderText = "Số phiếu, mã cuốn sách, mã độc giả";
+            this.txtFind.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(148)))), ((int)(((byte)(163)))), ((int)(((byte)(184)))));
+            this.txtFind.PlaceholderText = "Số phiếu, mã cuốn sách, mã độc giả...";
             this.txtFind.SelectedText = "";
-            this.txtFind.Size = new System.Drawing.Size(288, 23);
+            this.txtFind.Size = new System.Drawing.Size(260, 40);
             this.txtFind.TabIndex = 21;
             // 
-            // butRefresh
+            // butFind
             // 
-            this.butRefresh.CheckedState.ImageSize = new System.Drawing.Size(45, 45);
-            this.butRefresh.HoverState.ImageSize = new System.Drawing.Size(30, 30);
-            this.butRefresh.Image = global::GUI.Properties.Resources.phieumuontra;
-            this.butRefresh.ImageOffset = new System.Drawing.Point(0, 0);
-            this.butRefresh.ImageRotate = 0F;
-            this.butRefresh.ImageSize = new System.Drawing.Size(30, 30);
-            this.butRefresh.Location = new System.Drawing.Point(157, 59);
-            this.butRefresh.Name = "butRefresh";
-            this.butRefresh.PressedState.ImageSize = new System.Drawing.Size(64, 64);
-            this.butRefresh.Size = new System.Drawing.Size(78, 62);
-            this.butRefresh.TabIndex = 9;
-            this.butRefresh.Click += new System.EventHandler(this.butRefresh_Click);
+            this.butFind.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.butFind.BorderRadius = 8;
+            this.butFind.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.butFind.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butFind.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butFind.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butFind.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butFind.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.butFind.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.butFind.ForeColor = System.Drawing.Color.White;
+            this.butFind.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
+            this.butFind.Image = global::GUI.Properties.Resources.search_icon;
+            this.butFind.ImageOffset = new System.Drawing.Point(-2, 0);
+            this.butFind.ImageSize = new System.Drawing.Size(14, 14);
+            this.butFind.Location = new System.Drawing.Point(566, 6);
+            this.butFind.Name = "butFind";
+            this.butFind.Size = new System.Drawing.Size(100, 40);
+            this.butFind.TabIndex = 20;
+            this.butFind.Text = "Tìm kiếm";
+            this.butFind.Click += new System.EventHandler(this.butFind_Click);
             // 
-            // butAdd
+            // comboTinhTrang
             // 
-            this.butAdd.AutoRoundedCorners = true;
-            this.butAdd.BorderRadius = 14;
-            this.butAdd.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butAdd.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butAdd.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butAdd.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butAdd.FillColor = System.Drawing.Color.SlateBlue;
-            this.butAdd.Font = new System.Drawing.Font("Segoe UI Variable Display Semib", 10.8F, System.Drawing.FontStyle.Bold);
-            this.butAdd.ForeColor = System.Drawing.Color.White;
-            this.butAdd.Image = global::GUI.Properties.Resources.Plus_icon;
-            this.butAdd.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.butAdd.ImageOffset = new System.Drawing.Point(2, 0);
-            this.butAdd.Location = new System.Drawing.Point(5, 75);
-            this.butAdd.Name = "butAdd";
-            this.butAdd.Size = new System.Drawing.Size(146, 30);
-            this.butAdd.TabIndex = 6;
-            this.butAdd.Text = "Thêm Phiếu";
-            this.butAdd.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.butAdd.TextOffset = new System.Drawing.Point(3, 0);
-            this.butAdd.Click += new System.EventHandler(this.butAdd_Click);
+            this.comboTinhTrang.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.comboTinhTrang.BackColor = System.Drawing.Color.Transparent;
+            this.comboTinhTrang.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this.comboTinhTrang.BorderRadius = 8;
+            this.comboTinhTrang.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
+            this.comboTinhTrang.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.comboTinhTrang.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.comboTinhTrang.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.comboTinhTrang.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.comboTinhTrang.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this.comboTinhTrang.ItemHeight = 34;
+            this.comboTinhTrang.Location = new System.Drawing.Point(676, 6);
+            this.comboTinhTrang.Name = "comboTinhTrang";
+            this.comboTinhTrang.Size = new System.Drawing.Size(180, 40);
+            this.comboTinhTrang.TabIndex = 22;
+            // 
+            // butFil
+            // 
+            this.butFil.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.butFil.BorderRadius = 8;
+            this.butFil.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.butFil.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butFil.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butFil.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butFil.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butFil.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.butFil.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.butFil.ForeColor = System.Drawing.Color.White;
+            this.butFil.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
+            this.butFil.Image = global::GUI.Properties.Resources.search_icon;
+            this.butFil.ImageOffset = new System.Drawing.Point(-2, 0);
+            this.butFil.ImageSize = new System.Drawing.Size(14, 14);
+            this.butFil.Location = new System.Drawing.Point(864, 6);
+            this.butFil.Name = "butFil";
+            this.butFil.Size = new System.Drawing.Size(148, 40);
+            this.butFil.TabIndex = 23;
+            this.butFil.Text = "Lọc tình trạng";
+            this.butFil.Click += new System.EventHandler(this.butFil_Click);
             // 
             // PhieuMuonGrid
             // 
             this.PhieuMuonGrid.AllowUserToAddRows = false;
             this.PhieuMuonGrid.AllowUserToDeleteRows = false;
             this.PhieuMuonGrid.AllowUserToResizeRows = false;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.PhieuMuonGrid.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            this.PhieuMuonGrid.BackgroundColor = System.Drawing.Color.White;
+            this.PhieuMuonGrid.BorderStyle = System.Windows.Forms.BorderStyle.None;
             dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.SlateBlue;
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.SlateBlue;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.Padding = new System.Windows.Forms.Padding(4, 0, 0, 0);
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.White;
             dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
             this.PhieuMuonGrid.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
-            this.PhieuMuonGrid.ColumnHeadersHeight = 35;
-            this.PhieuMuonGrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
+            this.PhieuMuonGrid.ColumnHeadersHeight = 44;
+            this.PhieuMuonGrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             this.PhieuMuonGrid.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.isChosen,
             this.SoPhieuMuon,
@@ -231,44 +320,45 @@ namespace GUI.UserControls
             this.Edit});
             dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            dataGridViewCellStyle3.Padding = new System.Windows.Forms.Padding(4, 0, 0, 0);
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(231)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
             this.PhieuMuonGrid.DefaultCellStyle = dataGridViewCellStyle3;
             this.PhieuMuonGrid.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.PhieuMuonGrid.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            this.PhieuMuonGrid.Location = new System.Drawing.Point(0, 124);
+            this.PhieuMuonGrid.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
+            this.PhieuMuonGrid.Location = new System.Drawing.Point(16, 70);
+            this.PhieuMuonGrid.Margin = new System.Windows.Forms.Padding(0);
             this.PhieuMuonGrid.Name = "PhieuMuonGrid";
             this.PhieuMuonGrid.RowHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            this.PhieuMuonGrid.RowHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.PhieuMuonGrid.RowHeadersVisible = false;
             this.PhieuMuonGrid.RowHeadersWidth = 51;
-            this.PhieuMuonGrid.RowTemplate.Height = 30;
-            this.PhieuMuonGrid.Size = new System.Drawing.Size(997, 472);
+            this.PhieuMuonGrid.RowTemplate.Height = 40;
+            this.PhieuMuonGrid.Size = new System.Drawing.Size(1012, 552);
             this.PhieuMuonGrid.TabIndex = 1;
-            this.PhieuMuonGrid.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
+            this.PhieuMuonGrid.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.PhieuMuonGrid.ThemeStyle.AlternatingRowsStyle.Font = null;
             this.PhieuMuonGrid.ThemeStyle.AlternatingRowsStyle.ForeColor = System.Drawing.Color.Empty;
             this.PhieuMuonGrid.ThemeStyle.AlternatingRowsStyle.SelectionBackColor = System.Drawing.Color.Empty;
             this.PhieuMuonGrid.ThemeStyle.AlternatingRowsStyle.SelectionForeColor = System.Drawing.Color.Empty;
             this.PhieuMuonGrid.ThemeStyle.BackColor = System.Drawing.Color.White;
-            this.PhieuMuonGrid.ThemeStyle.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            this.PhieuMuonGrid.ThemeStyle.HeaderStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
+            this.PhieuMuonGrid.ThemeStyle.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
+            this.PhieuMuonGrid.ThemeStyle.HeaderStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
             this.PhieuMuonGrid.ThemeStyle.HeaderStyle.BorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            this.PhieuMuonGrid.ThemeStyle.HeaderStyle.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.PhieuMuonGrid.ThemeStyle.HeaderStyle.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.PhieuMuonGrid.ThemeStyle.HeaderStyle.ForeColor = System.Drawing.Color.White;
-            this.PhieuMuonGrid.ThemeStyle.HeaderStyle.HeaightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
-            this.PhieuMuonGrid.ThemeStyle.HeaderStyle.Height = 35;
+            this.PhieuMuonGrid.ThemeStyle.HeaderStyle.HeaightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            this.PhieuMuonGrid.ThemeStyle.HeaderStyle.Height = 44;
             this.PhieuMuonGrid.ThemeStyle.ReadOnly = false;
             this.PhieuMuonGrid.ThemeStyle.RowsStyle.BackColor = System.Drawing.Color.White;
             this.PhieuMuonGrid.ThemeStyle.RowsStyle.BorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
-            this.PhieuMuonGrid.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.PhieuMuonGrid.ThemeStyle.RowsStyle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            this.PhieuMuonGrid.ThemeStyle.RowsStyle.Height = 30;
-            this.PhieuMuonGrid.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            this.PhieuMuonGrid.ThemeStyle.RowsStyle.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            this.PhieuMuonGrid.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.PhieuMuonGrid.ThemeStyle.RowsStyle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this.PhieuMuonGrid.ThemeStyle.RowsStyle.Height = 40;
+            this.PhieuMuonGrid.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(231)))), ((int)(((byte)(255)))));
+            this.PhieuMuonGrid.ThemeStyle.RowsStyle.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.PhieuMuonGrid.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.PhieuMuonGrid_CellClick);
             this.PhieuMuonGrid.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.PhieuMuonGrid_CellContentClick);
             // 
@@ -362,12 +452,15 @@ namespace GUI.UserControls
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.Controls.Add(this.PhieuMuonGrid);
-            this.Controls.Add(this.siticonePanel1);
+            this.Controls.Add(this.parentPanel);
             this.Name = "ucQLPhieuMuon";
-            this.Size = new System.Drawing.Size(997, 596);
-            this.siticonePanel1.ResumeLayout(false);
+            this.Size = new System.Drawing.Size(1100, 750);
+            this.parentPanel.ResumeLayout(false);
+            this.cardPanel.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.PhieuMuonGrid)).EndInit();
+            this.siticonePanel1.ResumeLayout(false);
+            this.pnlHeader.ResumeLayout(false);
+            this.pnlHeader.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pHIEUMUONTRABindingSource)).EndInit();
             this.ResumeLayout(false);
 
@@ -375,6 +468,12 @@ namespace GUI.UserControls
 
         #endregion
 
+        private Siticone.Desktop.UI.WinForms.SiticonePanel parentPanel;
+        private System.Windows.Forms.Panel pnlHeader;
+        private System.Windows.Forms.Label lblHeaderDesc;
+        private System.Windows.Forms.Label lblHeaderTitle;
+        private System.Windows.Forms.Label lblBreadcrumb;
+        private Siticone.Desktop.UI.WinForms.SiticonePanel cardPanel;
         private Siticone.Desktop.UI.WinForms.SiticonePanel siticonePanel1;
         private Siticone.Desktop.UI.WinForms.SiticoneDataGridView PhieuMuonGrid;
         private BindingSource pHIEUMUONTRABindingSource;

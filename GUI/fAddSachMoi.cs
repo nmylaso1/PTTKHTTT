@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -9,7 +9,6 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using BUS;
 using DTO;
-using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace GUI
 {
@@ -28,6 +27,7 @@ namespace GUI
             comboTuaSach.DisplayMember = "TenTuaSach" ;
             comboTuaSach.ValueMember = "id";
             dateNgayNhap.Value = DateTime.Now;
+            labelThanhTien.Text = "Tổng thành tiền: 0 VNĐ";
         }
         private int DonGia = 0;
         private int SoLuongNhap = 0;
@@ -64,7 +64,7 @@ namespace GUI
             }
             int ThanhTien = this.SoLuongNhap * this.DonGia;
             int id = (int)comboTuaSach.SelectedValue;
-            labelThanhTien.Text = "Thành tiền: " + ThanhTien.ToString();
+            labelThanhTien.Text = "Tổng thành tiền: " + ThanhTien.ToString("N0") + " VNĐ";
             Tuple<string,int> kq = BUSSach.Instance.AddSach(id,this.SoLuongNhap,this.DonGia,Nam,NXB);
             int idSach = kq.Item2;
             string err = kq.Item1;
@@ -111,7 +111,7 @@ namespace GUI
             //soLuongNhap = Convert.ToInt32(txtSoLuongNhap.Text);
             
             int ThanhTien = DonGia * SoLuongNhap;
-            labelThanhTien.Text = "Thành tiền: " + ThanhTien.ToString();
+            labelThanhTien.Text = "Tổng thành tiền: " + ThanhTien.ToString("N0") + " VNĐ";
             
         }
 
@@ -130,7 +130,7 @@ namespace GUI
                 
             }
             int ThanhTien = DonGia * SoLuongNhap;
-            labelThanhTien.Text = "Thành tiền: "+ ThanhTien.ToString();
+            labelThanhTien.Text = "Tổng thành tiền: " + ThanhTien.ToString("N0") + " VNĐ";
 
         }
 

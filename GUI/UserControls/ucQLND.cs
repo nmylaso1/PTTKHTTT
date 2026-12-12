@@ -1,4 +1,4 @@
-﻿using GUI;
+using GUI;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -32,14 +32,18 @@ namespace GUI.UserControls
 
         private void butNguoiDung_Click(object sender, EventArgs e)
         {
+            butNguoiDung.Checked = true;
+            butNhomND.Checked = false;
             Control[] con = container.Controls.Find("nguoidung", false);
-            con[0].BringToFront();
+            if (con.Length > 0) con[0].BringToFront();
         }
 
         private void butNhomND_Click(object sender, EventArgs e)
         {
+            butNhomND.Checked = true;
+            butNguoiDung.Checked = false;
             Control[] con = container.Controls.Find("nhomnd", false);
-            con[0].BringToFront();
+            if (con.Length > 0) con[0].BringToFront();
         }
     }
 }

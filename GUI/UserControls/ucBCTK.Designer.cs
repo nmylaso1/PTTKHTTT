@@ -1,4 +1,4 @@
-﻿using Siticone.Desktop.UI.WinForms;
+using Siticone.Desktop.UI.WinForms;
 
 namespace GUI.UserControls
 {
@@ -40,14 +40,18 @@ namespace GUI.UserControls
             // 
             // siticoneGradientPanel1
             // 
-            this.siticoneGradientPanel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(241)))), ((int)(((byte)(255)))));
+            this.siticoneGradientPanel1.BackColor = System.Drawing.Color.White;
             this.siticoneGradientPanel1.Controls.Add(this.siticoneContainerControl1);
             this.siticoneGradientPanel1.Controls.Add(this.butTraTre);
             this.siticoneGradientPanel1.Controls.Add(this.butTheLoai);
+            this.siticoneGradientPanel1.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
+            this.siticoneGradientPanel1.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 1);
             this.siticoneGradientPanel1.Dock = System.Windows.Forms.DockStyle.Top;
+            this.siticoneGradientPanel1.FillColor = System.Drawing.Color.White;
+            this.siticoneGradientPanel1.FillColor2 = System.Drawing.Color.White;
             this.siticoneGradientPanel1.Location = new System.Drawing.Point(0, 0);
             this.siticoneGradientPanel1.Name = "siticoneGradientPanel1";
-            this.siticoneGradientPanel1.Size = new System.Drawing.Size(997, 50);
+            this.siticoneGradientPanel1.Size = new System.Drawing.Size(997, 52);
             this.siticoneGradientPanel1.TabIndex = 0;
             // 
             // siticoneContainerControl1
@@ -60,13 +64,13 @@ namespace GUI.UserControls
             // 
             // butTraTre
             // 
-            this.butTraTre.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(241)))), ((int)(((byte)(255)))));
+            this.butTraTre.BackColor = System.Drawing.Color.Transparent;
             this.butTraTre.BorderColor = System.Drawing.Color.Transparent;
             this.butTraTre.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
-            this.butTraTre.CheckedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(210)))), ((int)(((byte)(218)))), ((int)(((byte)(255)))));
-            this.butTraTre.CheckedState.CustomBorderColor = System.Drawing.Color.SlateBlue;
-            this.butTraTre.CheckedState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(210)))), ((int)(((byte)(218)))), ((int)(((byte)(255)))));
-            this.butTraTre.CheckedState.ForeColor = System.Drawing.Color.SlateBlue;
+            this.butTraTre.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTraTre.CheckedState.FillColor = System.Drawing.Color.Transparent;
+            this.butTraTre.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTraTre.CustomBorderColor = System.Drawing.Color.Transparent;
             this.butTraTre.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butTraTre.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
             this.butTraTre.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
@@ -74,25 +78,28 @@ namespace GUI.UserControls
             this.butTraTre.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butTraTre.Dock = System.Windows.Forms.DockStyle.Left;
             this.butTraTre.FillColor = System.Drawing.Color.Transparent;
-            this.butTraTre.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butTraTre.ForeColor = System.Drawing.Color.DarkSlateBlue;
-            this.butTraTre.HoverState.FillColor = System.Drawing.Color.Transparent;
-            this.butTraTre.Location = new System.Drawing.Point(239, 0);
+            this.butTraTre.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.butTraTre.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
+            this.butTraTre.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
+            this.butTraTre.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this.butTraTre.Location = new System.Drawing.Point(210, 0);
             this.butTraTre.Name = "butTraTre";
-            this.butTraTre.Size = new System.Drawing.Size(239, 50);
+            this.butTraTre.PressedColor = System.Drawing.Color.Transparent;
+            this.butTraTre.Size = new System.Drawing.Size(180, 52);
             this.butTraTre.TabIndex = 1;
             this.butTraTre.Text = "Sách trả trễ";
             this.butTraTre.Click += new System.EventHandler(this.butTraTre_Click);
             // 
             // butTheLoai
             // 
-            this.butTheLoai.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(241)))), ((int)(((byte)(255)))));
+            this.butTheLoai.BackColor = System.Drawing.Color.Transparent;
             this.butTheLoai.BorderColor = System.Drawing.Color.Transparent;
             this.butTheLoai.ButtonMode = Siticone.Desktop.UI.WinForms.Enums.ButtonMode.RadioButton;
-            this.butTheLoai.CheckedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(210)))), ((int)(((byte)(218)))), ((int)(((byte)(255)))));
-            this.butTheLoai.CheckedState.CustomBorderColor = System.Drawing.Color.SlateBlue;
-            this.butTheLoai.CheckedState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(210)))), ((int)(((byte)(218)))), ((int)(((byte)(255)))));
-            this.butTheLoai.CheckedState.ForeColor = System.Drawing.Color.SlateBlue;
+            this.butTheLoai.Checked = true;
+            this.butTheLoai.CheckedState.CustomBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTheLoai.CheckedState.FillColor = System.Drawing.Color.Transparent;
+            this.butTheLoai.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butTheLoai.CustomBorderColor = System.Drawing.Color.Transparent;
             this.butTheLoai.CustomBorderThickness = new System.Windows.Forms.Padding(0, 0, 0, 3);
             this.butTheLoai.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
             this.butTheLoai.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
@@ -100,24 +107,26 @@ namespace GUI.UserControls
             this.butTheLoai.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.butTheLoai.Dock = System.Windows.Forms.DockStyle.Left;
             this.butTheLoai.FillColor = System.Drawing.Color.Transparent;
-            this.butTheLoai.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butTheLoai.ForeColor = System.Drawing.Color.DarkSlateBlue;
-            this.butTheLoai.HoverState.FillColor = System.Drawing.Color.Transparent;
+            this.butTheLoai.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.butTheLoai.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
+            this.butTheLoai.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
+            this.butTheLoai.HoverState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.butTheLoai.Location = new System.Drawing.Point(0, 0);
             this.butTheLoai.Name = "butTheLoai";
-            this.butTheLoai.Size = new System.Drawing.Size(239, 50);
+            this.butTheLoai.PressedColor = System.Drawing.Color.Transparent;
+            this.butTheLoai.Size = new System.Drawing.Size(210, 52);
             this.butTheLoai.TabIndex = 0;
             this.butTheLoai.Text = "Mượn theo thể loại";
             this.butTheLoai.Click += new System.EventHandler(this.butTheLoai_Click);
             // 
             // container
             // 
-            this.container.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(241)))), ((int)(((byte)(255)))));
+            this.container.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.container.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.container.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(241)))), ((int)(((byte)(255)))));
-            this.container.Location = new System.Drawing.Point(0, 50);
+            this.container.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.container.Location = new System.Drawing.Point(0, 52);
             this.container.Name = "container";
-            this.container.Size = new System.Drawing.Size(997, 602);
+            this.container.Size = new System.Drawing.Size(997, 600);
             this.container.TabIndex = 1;
             this.container.Text = "siticoneContainerControl2";
             // 
@@ -125,6 +134,7 @@ namespace GUI.UserControls
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.Controls.Add(this.container);
             this.Controls.Add(this.siticoneGradientPanel1);
             this.Name = "ucBCTK";
@@ -143,6 +153,5 @@ namespace GUI.UserControls
         private Siticone.Desktop.UI.WinForms.SiticoneContainerControl container;
         private static ucMuonTheoTheLoai uctheloai;
         private static ucSachTraTre uctratre;
-        //public SiticoneContainerControl Container1 { get => container; set => container = value; }
     }
 }

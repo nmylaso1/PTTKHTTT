@@ -1,4 +1,4 @@
-﻿using BUS;
+using BUS;
 using DTO;
 using System;
 using System.Collections.Generic;
@@ -32,7 +32,7 @@ namespace GUI
             labelHoTen.Text +=" "+ PhieuMuon.DOCGIA.TenDocGia;
             labelMaDG.Text +=": " +PhieuMuon.DOCGIA.MaDocGia;
             labelTheLoai.Text += PhieuMuon.CUONSACH.SACH.TUASACH.THELOAI.TenTheLoai;
-            labelTongNoHienTai.Text += PhieuMuon.DOCGIA.TongNoHienTai.ToString();
+            labelTongNoHienTai.Text += ((int)PhieuMuon.DOCGIA.TongNoHienTai).ToString("N0") + " VNĐ";
             if(PhieuMuon.NgayTra !=null)
             {
                 dateNgayTra.Visible= false;
@@ -46,13 +46,30 @@ namespace GUI
             else
             dateNgayTra.Value = DateTime.Now.Date;
             THAMSO thamso = BUSThamSo.Instance.GetAllThamSo();
-            labelDonGiaPhat.Text += thamso.DonGiaPhat.ToString();
+            labelDonGiaPhat.Text += thamso.DonGiaPhat.ToString("N0") + " VNĐ/ngày";
             int TienPhat = 0;
             if (dateNgayTra.Value > PhieuMuon.HanTra)
                 TienPhat = (int)((DateTime)dateNgayTra.Value - (DateTime)PhieuMuon.HanTra).TotalDays;
-            labelSoNgayTre.Text = "Số ngày trả trễ: " +TienPhat.ToString();
-            labelTienPhat.Text = "Tiền phạt: " + (thamso.DonGiaPhat * TienPhat).ToString();
-            labelTongNoMoi.Text = "Tổng nợ mới: " + ((int)PhieuMuon.DOCGIA.TongNoHienTai + thamso.DonGiaPhat * TienPhat).ToString();
+            labelSoNgayTre.Text = "Số ngày trả trễ: " + TienPhat.ToString() + " ngày";
+            labelTienPhat.Text = "Tiền phạt: " + (thamso.DonGiaPhat * TienPhat).ToString("N0") + " VNĐ";
+            labelTongNoMoi.Text = "Tổng nợ mới: " + (((int)PhieuMuon.DOCGIA.TongNoHienTai + thamso.DonGiaPhat * TienPhat)).ToString("N0") + " VNĐ";
+            UpdateFineColors(TienPhat);
+        }
+
+        private void UpdateFineColors(int soNgayTre)
+        {
+            if (soNgayTre > 0)
+            {
+                labelSoNgayTre.ForeColor = Color.FromArgb(220, 38, 38);
+                labelTienPhat.ForeColor = Color.FromArgb(220, 38, 38);
+                labelTongNoMoi.ForeColor = Color.FromArgb(220, 38, 38);
+            }
+            else
+            {
+                labelSoNgayTre.ForeColor = Color.FromArgb(30, 41, 59);
+                labelTienPhat.ForeColor = Color.FromArgb(30, 41, 59);
+                labelTongNoMoi.ForeColor = Color.FromArgb(30, 41, 59);
+            }
         }
 
         private void dateNgayTra_ValueChanged(object sender, EventArgs e)
@@ -63,9 +80,10 @@ namespace GUI
                 int TienPhat = 0;
                 if (dateNgayTra.Value > PhieuMuon.HanTra)
                     TienPhat = (int)((DateTime)dateNgayTra.Value - (DateTime)PhieuMuon.HanTra).TotalDays;
-                labelSoNgayTre.Text = "Số ngày trả trễ: " + TienPhat.ToString();
-                labelTienPhat.Text = "Tiền phạt: " + (thamso.DonGiaPhat * TienPhat).ToString();
-                labelTongNoMoi.Text = "Tổng nợ mới: " + ((int)PhieuMuon.DOCGIA.TongNoHienTai + thamso.DonGiaPhat * TienPhat).ToString();
+                labelSoNgayTre.Text = "Số ngày trả trễ: " + TienPhat.ToString() + " ngày";
+                labelTienPhat.Text = "Tiền phạt: " + (thamso.DonGiaPhat * TienPhat).ToString("N0") + " VNĐ";
+                labelTongNoMoi.Text = "Tổng nợ mới: " + (((int)PhieuMuon.DOCGIA.TongNoHienTai + thamso.DonGiaPhat * TienPhat)).ToString("N0") + " VNĐ";
+                UpdateFineColors(TienPhat);
             }
         }
 
@@ -73,19 +91,21 @@ namespace GUI
         {
             if(isDaTra.Checked == true) 
             {
-            THAMSO thamso = BUSThamSo.Instance.GetAllThamSo();
-            int TienPhat = 0;
-            if (dateNgayTra.Value > PhieuMuon.HanTra)
-                TienPhat = (int)((DateTime)dateNgayTra.Value - (DateTime)PhieuMuon.HanTra).TotalDays;
-            labelSoNgayTre.Text = "Số ngày trả trễ: " + TienPhat.ToString();
-            labelTienPhat.Text = "Tiền phạt: " + (thamso.DonGiaPhat * TienPhat).ToString();
-            labelTongNoMoi.Text = "Tổng nợ mới: " + ((int)PhieuMuon.DOCGIA.TongNoHienTai+ thamso.DonGiaPhat * TienPhat).ToString();
+                THAMSO thamso = BUSThamSo.Instance.GetAllThamSo();
+                int TienPhat = 0;
+                if (dateNgayTra.Value > PhieuMuon.HanTra)
+                    TienPhat = (int)((DateTime)dateNgayTra.Value - (DateTime)PhieuMuon.HanTra).TotalDays;
+                labelSoNgayTre.Text = "Số ngày trả trễ: " + TienPhat.ToString() + " ngày";
+                labelTienPhat.Text = "Tiền phạt: " + (thamso.DonGiaPhat * TienPhat).ToString("N0") + " VNĐ";
+                labelTongNoMoi.Text = "Tổng nợ mới: " + (((int)PhieuMuon.DOCGIA.TongNoHienTai + thamso.DonGiaPhat * TienPhat)).ToString("N0") + " VNĐ";
+                UpdateFineColors(TienPhat);
             }
             else
             {
-                labelSoNgayTre.Text = "Số ngày trả trễ: ";
-                labelTienPhat.Text = "Tiền phạt: ";
-                labelTongNoMoi.Text = "Tổng nợ mới: ";
+                labelSoNgayTre.Text = "Số ngày trả trễ: 0 ngày";
+                labelTienPhat.Text = "Tiền phạt: 0 VNĐ";
+                labelTongNoMoi.Text = "Tổng nợ mới: 0 VNĐ";
+                UpdateFineColors(0);
             }
         }
 

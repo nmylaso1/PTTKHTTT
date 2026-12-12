@@ -1,4 +1,4 @@
-﻿using System.Windows.Forms;
+using System.Windows.Forms;
 
 namespace GUI
 {
@@ -58,7 +58,6 @@ namespace GUI
             this.label2 = new System.Windows.Forms.Label();
             this.label12 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
-            this.siticoneControlBox1 = new Siticone.Desktop.UI.WinForms.SiticoneControlBox();
             this.printDocument1 = new System.Drawing.Printing.PrintDocument();
             this.siticoneDragControl1 = new Siticone.Desktop.UI.WinForms.SiticoneDragControl(this.components);
             this.ErrorDia = new Siticone.Desktop.UI.WinForms.SiticoneMessageDialog();
@@ -77,9 +76,12 @@ namespace GUI
             // 
             // siticonePanel1
             // 
-            this.siticonePanel1.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.siticonePanel1.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(170)))), ((int)(((byte)(196)))), ((int)(((byte)(255)))));
-            this.siticonePanel1.BorderThickness = 2;
+            this.siticonePanel1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.siticonePanel1.BackColor = System.Drawing.Color.White;
+            this.siticonePanel1.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
+            this.siticonePanel1.BorderRadius = 14;
+            this.siticonePanel1.BorderThickness = 1;
             this.siticonePanel1.Controls.Add(this.comboDocGia);
             this.siticonePanel1.Controls.Add(this.comboCuonSach);
             this.siticonePanel1.Controls.Add(this.siticoneVSeparator2);
@@ -104,12 +106,14 @@ namespace GUI
             this.siticonePanel1.Controls.Add(this.label2);
             this.siticonePanel1.Controls.Add(this.label12);
             this.siticonePanel1.Controls.Add(this.label1);
-            this.siticonePanel1.Location = new System.Drawing.Point(100, 116);
-            this.siticonePanel1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.siticonePanel1.Location = new System.Drawing.Point(35, 88);
             this.siticonePanel1.Name = "siticonePanel1";
-            this.siticonePanel1.Size = new System.Drawing.Size(973, 729);
+            this.siticonePanel1.ShadowDecoration.BorderRadius = 14;
+            this.siticonePanel1.ShadowDecoration.Color = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this.siticonePanel1.ShadowDecoration.Depth = 15;
+            this.siticonePanel1.ShadowDecoration.Enabled = true;
+            this.siticonePanel1.Size = new System.Drawing.Size(890, 580);
             this.siticonePanel1.TabIndex = 1;
-            this.siticonePanel1.Paint += new System.Windows.Forms.PaintEventHandler(this.siticonePanel1_Paint);
             // 
             // comboDocGia
             // 
@@ -117,11 +121,13 @@ namespace GUI
             this.comboDocGia.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             this.comboDocGia.DataSource = this.dOCGIABindingSource;
             this.comboDocGia.DisplayMember = "MaDocGia";
-            this.comboDocGia.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.comboDocGia.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.comboDocGia.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.comboDocGia.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.comboDocGia.FormattingEnabled = true;
-            this.comboDocGia.Location = new System.Drawing.Point(592, 201);
+            this.comboDocGia.Location = new System.Drawing.Point(475, 132);
             this.comboDocGia.Name = "comboDocGia";
-            this.comboDocGia.Size = new System.Drawing.Size(236, 32);
+            this.comboDocGia.Size = new System.Drawing.Size(370, 31);
             this.comboDocGia.TabIndex = 155;
             this.comboDocGia.ValueMember = "ID";
             this.comboDocGia.SelectedIndexChanged += new System.EventHandler(this.comboDocGia_SelectedIndexChanged);
@@ -138,11 +144,13 @@ namespace GUI
             this.comboCuonSach.BackColor = System.Drawing.SystemColors.Window;
             this.comboCuonSach.DataSource = this.cUONSACHBindingSource;
             this.comboCuonSach.DisplayMember = "MaCuonSach";
-            this.comboCuonSach.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.comboCuonSach.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.comboCuonSach.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.comboCuonSach.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.comboCuonSach.FormattingEnabled = true;
-            this.comboCuonSach.Location = new System.Drawing.Point(122, 201);
+            this.comboCuonSach.Location = new System.Drawing.Point(36, 132);
             this.comboCuonSach.Name = "comboCuonSach";
-            this.comboCuonSach.Size = new System.Drawing.Size(231, 32);
+            this.comboCuonSach.Size = new System.Drawing.Size(370, 31);
             this.comboCuonSach.TabIndex = 154;
             this.comboCuonSach.ValueMember = "id";
             this.comboCuonSach.SelectedIndexChanged += new System.EventHandler(this.comboCuonSach_SelectedIndexChanged);
@@ -153,93 +161,98 @@ namespace GUI
             // 
             // siticoneVSeparator2
             // 
-            this.siticoneVSeparator2.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.siticoneVSeparator2.FillThickness = 2;
-            this.siticoneVSeparator2.Location = new System.Drawing.Point(499, 434);
+            this.siticoneVSeparator2.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
+            this.siticoneVSeparator2.FillThickness = 1;
+            this.siticoneVSeparator2.Location = new System.Drawing.Point(445, 260);
             this.siticoneVSeparator2.Name = "siticoneVSeparator2";
-            this.siticoneVSeparator2.Size = new System.Drawing.Size(10, 176);
+            this.siticoneVSeparator2.Size = new System.Drawing.Size(1, 160);
             this.siticoneVSeparator2.TabIndex = 151;
             // 
             // siticoneVSeparator1
             // 
-            this.siticoneVSeparator1.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.siticoneVSeparator1.FillThickness = 2;
-            this.siticoneVSeparator1.Location = new System.Drawing.Point(499, 139);
+            this.siticoneVSeparator1.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
+            this.siticoneVSeparator1.FillThickness = 1;
+            this.siticoneVSeparator1.Location = new System.Drawing.Point(445, 80);
             this.siticoneVSeparator1.Name = "siticoneVSeparator1";
-            this.siticoneVSeparator1.Size = new System.Drawing.Size(10, 176);
+            this.siticoneVSeparator1.Size = new System.Drawing.Size(1, 150);
             this.siticoneVSeparator1.TabIndex = 151;
             // 
             // siticoneSeparator2
             // 
-            this.siticoneSeparator2.FillColor = System.Drawing.Color.DarkSlateBlue;
-            this.siticoneSeparator2.Location = new System.Drawing.Point(213, 340);
+            this.siticoneSeparator2.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
+            this.siticoneSeparator2.Location = new System.Drawing.Point(36, 60);
             this.siticoneSeparator2.Name = "siticoneSeparator2";
-            this.siticoneSeparator2.Size = new System.Drawing.Size(568, 28);
+            this.siticoneSeparator2.Size = new System.Drawing.Size(818, 10);
             this.siticoneSeparator2.TabIndex = 150;
             // 
             // butSave
             // 
+            this.butSave.BorderRadius = 8;
+            this.butSave.Cursor = System.Windows.Forms.Cursors.Hand;
             this.butSave.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
             this.butSave.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.butSave.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
             this.butSave.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butSave.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.butSave.Font = new System.Drawing.Font("Segoe UI Variable Display Semib", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butSave.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.butSave.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butSave.ForeColor = System.Drawing.Color.White;
-            this.butSave.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.butSave.Location = new System.Drawing.Point(425, 663);
+            this.butSave.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(175)))));
+            this.butSave.Location = new System.Drawing.Point(295, 490);
             this.butSave.Name = "butSave";
-            this.butSave.Size = new System.Drawing.Size(150, 50);
+            this.butSave.Size = new System.Drawing.Size(300, 48);
             this.butSave.TabIndex = 65;
-            this.butSave.Text = "Lưu";
+            this.butSave.Text = "LẬP PHIẾU MƯỢN";
             this.butSave.Click += new System.EventHandler(this.butSave_Click_1);
             // 
             // label13
             // 
             this.label13.AutoSize = true;
-            this.label13.Font = new System.Drawing.Font("Segoe UI Variable Display Semib", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label13.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.label13.Location = new System.Drawing.Point(625, 117);
+            this.label13.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label13.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.label13.Location = new System.Drawing.Point(475, 80);
             this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(240, 37);
+            this.label13.Size = new System.Drawing.Size(179, 23);
             this.label13.TabIndex = 147;
-            this.label13.Text = "Thông tin độc giả";
+            this.label13.Text = "THÔNG TIN ĐỘC GIẢ";
             // 
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Segoe UI Variable Display Semib", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.label8.Location = new System.Drawing.Point(382, 371);
+            this.label8.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.label8.Location = new System.Drawing.Point(36, 245);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(236, 37);
+            this.label8.Size = new System.Drawing.Size(167, 23);
             this.label8.TabIndex = 146;
-            this.label8.Text = "Chi tiết mượn trả";
+            this.label8.Text = "CHI TIẾT MƯỢN TRẢ";
             // 
             // label10
             // 
             this.label10.AutoSize = true;
-            this.label10.Font = new System.Drawing.Font("Segoe UI Variable Display Semib", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.label10.Location = new System.Drawing.Point(140, 117);
+            this.label10.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
+            this.label10.Location = new System.Drawing.Point(36, 80);
             this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(275, 37);
+            this.label10.Size = new System.Drawing.Size(201, 23);
             this.label10.TabIndex = 146;
-            this.label10.Text = "Thông tin cuốn sách";
+            this.label10.Text = "THÔNG TIN CUỐN SÁCH";
             // 
             // dateNgayMuon
             // 
+            this.dateNgayMuon.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this.dateNgayMuon.BorderRadius = 6;
+            this.dateNgayMuon.BorderThickness = 1;
             this.dateNgayMuon.Checked = true;
-            this.dateNgayMuon.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(241)))), ((int)(((byte)(255)))));
-            this.dateNgayMuon.Font = new System.Drawing.Font("Segoe UI Variable Display", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dateNgayMuon.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.dateNgayMuon.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.dateNgayMuon.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dateNgayMuon.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.dateNgayMuon.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dateNgayMuon.Location = new System.Drawing.Point(122, 465);
+            this.dateNgayMuon.Location = new System.Drawing.Point(36, 298);
             this.dateNgayMuon.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dateNgayMuon.MaxDate = new System.DateTime(9998, 12, 31, 0, 0, 0, 0);
             this.dateNgayMuon.MinDate = new System.DateTime(1753, 1, 1, 0, 0, 0, 0);
             this.dateNgayMuon.Name = "dateNgayMuon";
-            this.dateNgayMuon.Size = new System.Drawing.Size(167, 50);
+            this.dateNgayMuon.Size = new System.Drawing.Size(180, 38);
             this.dateNgayMuon.TabIndex = 131;
             this.dateNgayMuon.Value = new System.DateTime(2022, 12, 2, 22, 44, 12, 275);
             this.dateNgayMuon.ValueChanged += new System.EventHandler(this.dateNgayMuon_ValueChanged_1);
@@ -247,66 +260,66 @@ namespace GUI
             // labelHanTra
             // 
             this.labelHanTra.AutoSize = true;
-            this.labelHanTra.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHanTra.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.labelHanTra.Location = new System.Drawing.Point(306, 474);
+            this.labelHanTra.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelHanTra.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(217)))), ((int)(((byte)(119)))), ((int)(((byte)(6)))));
+            this.labelHanTra.Location = new System.Drawing.Point(240, 305);
             this.labelHanTra.Name = "labelHanTra";
-            this.labelHanTra.Size = new System.Drawing.Size(148, 31);
+            this.labelHanTra.Size = new System.Drawing.Size(126, 25);
             this.labelHanTra.TabIndex = 129;
             this.labelHanTra.Text = "dd/mm/yyyy";
             // 
             // label11
             // 
             this.label11.AutoSize = true;
-            this.label11.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.label11.Location = new System.Drawing.Point(308, 441);
+            this.label11.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label11.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
+            this.label11.Location = new System.Drawing.Point(240, 275);
             this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(69, 24);
+            this.label11.Size = new System.Drawing.Size(122, 20);
             this.label11.TabIndex = 129;
-            this.label11.Text = "Hạn Trả";
+            this.label11.Text = "Hạn Trả Dự Kiến";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.label3.Location = new System.Drawing.Point(588, 173);
+            this.label3.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this.label3.Location = new System.Drawing.Point(475, 110);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(72, 24);
+            this.label3.Size = new System.Drawing.Size(111, 20);
             this.label3.TabIndex = 128;
-            this.label3.Text = "Độc Giả";
+            this.label3.Text = "Chọn Độc Giả *";
             // 
             // labelTheLoai
             // 
             this.labelTheLoai.AutoSize = true;
-            this.labelTheLoai.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelTheLoai.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.labelTheLoai.Location = new System.Drawing.Point(116, 295);
+            this.labelTheLoai.Font = new System.Drawing.Font("Segoe UI", 9.8F);
+            this.labelTheLoai.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.labelTheLoai.Location = new System.Drawing.Point(36, 202);
             this.labelTheLoai.Name = "labelTheLoai";
-            this.labelTheLoai.Size = new System.Drawing.Size(106, 31);
+            this.labelTheLoai.Size = new System.Drawing.Size(83, 23);
             this.labelTheLoai.TabIndex = 128;
             this.labelTheLoai.Text = "Thể Loại: ";
             // 
             // labelTienPhat
             // 
             this.labelTienPhat.AutoSize = true;
-            this.labelTienPhat.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelTienPhat.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.labelTienPhat.Location = new System.Drawing.Point(581, 544);
+            this.labelTienPhat.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelTienPhat.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
+            this.labelTienPhat.Location = new System.Drawing.Point(475, 330);
             this.labelTienPhat.Name = "labelTienPhat";
-            this.labelTienPhat.Size = new System.Drawing.Size(116, 31);
+            this.labelTienPhat.Size = new System.Drawing.Size(95, 23);
             this.labelTienPhat.TabIndex = 128;
             this.labelTienPhat.Text = "Tiền Phạt: ";
             // 
             // labelTongNoHienTai
             // 
             this.labelTongNoHienTai.AutoSize = true;
-            this.labelTongNoHienTai.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelTongNoHienTai.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.labelTongNoHienTai.Location = new System.Drawing.Point(586, 295);
+            this.labelTongNoHienTai.Font = new System.Drawing.Font("Segoe UI", 9.8F);
+            this.labelTongNoHienTai.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.labelTongNoHienTai.Location = new System.Drawing.Point(475, 202);
             this.labelTongNoHienTai.Name = "labelTongNoHienTai";
-            this.labelTongNoHienTai.Size = new System.Drawing.Size(195, 31);
+            this.labelTongNoHienTai.Size = new System.Drawing.Size(155, 23);
             this.labelTongNoHienTai.TabIndex = 128;
             this.labelTongNoHienTai.Text = "Tổng Nợ Hiện Tại: ";
             this.labelTongNoHienTai.Click += new System.EventHandler(this.labelTongNoHienTai_Click);
@@ -314,107 +327,95 @@ namespace GUI
             // labelDonGiaPhat
             // 
             this.labelDonGiaPhat.AutoSize = true;
-            this.labelDonGiaPhat.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelDonGiaPhat.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.labelDonGiaPhat.Location = new System.Drawing.Point(581, 489);
+            this.labelDonGiaPhat.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelDonGiaPhat.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this.labelDonGiaPhat.Location = new System.Drawing.Point(475, 302);
             this.labelDonGiaPhat.Name = "labelDonGiaPhat";
-            this.labelDonGiaPhat.Size = new System.Drawing.Size(154, 31);
+            this.labelDonGiaPhat.Size = new System.Drawing.Size(111, 21);
             this.labelDonGiaPhat.TabIndex = 128;
             this.labelDonGiaPhat.Text = "Đơn Giá Phạt: ";
             // 
             // labelTongNoMoi
             // 
             this.labelTongNoMoi.AutoSize = true;
-            this.labelTongNoMoi.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelTongNoMoi.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.labelTongNoMoi.Location = new System.Drawing.Point(581, 599);
+            this.labelTongNoMoi.Font = new System.Drawing.Font("Segoe UI", 11.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelTongNoMoi.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(78)))), ((int)(((byte)(216)))));
+            this.labelTongNoMoi.Location = new System.Drawing.Point(475, 360);
             this.labelTongNoMoi.Name = "labelTongNoMoi";
-            this.labelTongNoMoi.Size = new System.Drawing.Size(155, 31);
+            this.labelTongNoMoi.Size = new System.Drawing.Size(149, 28);
             this.labelTongNoMoi.TabIndex = 128;
             this.labelTongNoMoi.Text = "Tổng Nợ Mới: ";
             // 
             // labelSoNgayTre
             // 
             this.labelSoNgayTre.AutoSize = true;
-            this.labelSoNgayTre.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelSoNgayTre.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.labelSoNgayTre.Location = new System.Drawing.Point(581, 434);
+            this.labelSoNgayTre.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelSoNgayTre.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this.labelSoNgayTre.Location = new System.Drawing.Point(475, 275);
             this.labelSoNgayTre.Name = "labelSoNgayTre";
-            this.labelSoNgayTre.Size = new System.Drawing.Size(177, 31);
+            this.labelSoNgayTre.Size = new System.Drawing.Size(130, 21);
             this.labelSoNgayTre.TabIndex = 128;
             this.labelSoNgayTre.Text = "Số Ngày Trả Trễ: ";
             // 
             // labelHoTen
             // 
             this.labelHoTen.AutoSize = true;
-            this.labelHoTen.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHoTen.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.labelHoTen.Location = new System.Drawing.Point(586, 250);
+            this.labelHoTen.Font = new System.Drawing.Font("Segoe UI", 9.8F);
+            this.labelHoTen.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.labelHoTen.Location = new System.Drawing.Point(475, 172);
             this.labelHoTen.Name = "labelHoTen";
-            this.labelHoTen.Size = new System.Drawing.Size(93, 31);
+            this.labelHoTen.Size = new System.Drawing.Size(71, 23);
             this.labelHoTen.TabIndex = 128;
             this.labelHoTen.Text = "Họ Tên: ";
             // 
             // labelTenCS
             // 
             this.labelTenCS.AutoSize = true;
-            this.labelTenCS.Font = new System.Drawing.Font("Segoe UI Variable Display", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelTenCS.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.labelTenCS.Location = new System.Drawing.Point(116, 250);
+            this.labelTenCS.Font = new System.Drawing.Font("Segoe UI", 9.8F);
+            this.labelTenCS.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.labelTenCS.Location = new System.Drawing.Point(36, 172);
             this.labelTenCS.Name = "labelTenCS";
-            this.labelTenCS.Size = new System.Drawing.Size(59, 31);
+            this.labelTenCS.Size = new System.Drawing.Size(45, 23);
             this.labelTenCS.TabIndex = 128;
             this.labelTenCS.Text = "Tên: ";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.label2.Location = new System.Drawing.Point(118, 173);
+            this.label2.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this.label2.Location = new System.Drawing.Point(36, 110);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(125, 24);
+            this.label2.Size = new System.Drawing.Size(133, 20);
             this.label2.TabIndex = 128;
-            this.label2.Text = "Mã Cuốn Sách";
+            this.label2.Text = "Chọn Cuốn Sách *";
             // 
             // label12
             // 
             this.label12.AutoSize = true;
-            this.label12.Font = new System.Drawing.Font("Segoe UI Variable Display", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.label12.Location = new System.Drawing.Point(118, 439);
+            this.label12.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
+            this.label12.Location = new System.Drawing.Point(36, 275);
             this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(103, 24);
+            this.label12.Size = new System.Drawing.Size(102, 20);
             this.label12.TabIndex = 128;
-            this.label12.Text = "Ngày Mượn";
+            this.label12.Text = "Ngày Mượn *";
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI Variable Display", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.label1.Location = new System.Drawing.Point(322, 27);
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(10)))), ((int)(((byte)(36)))), ((int)(((byte)(82)))));
+            this.label1.Location = new System.Drawing.Point(36, 18);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(338, 49);
-            this.label1.TabIndex = 5;
-            this.label1.Text = "PHIẾU MƯỢN TRẢ";
-            this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // siticoneControlBox1
-            // 
-            this.siticoneControlBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.siticoneControlBox1.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
-            this.siticoneControlBox1.ForeColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.siticoneControlBox1.IconColor = System.Drawing.Color.White;
-            this.siticoneControlBox1.Location = new System.Drawing.Point(1087, -1);
-            this.siticoneControlBox1.Name = "siticoneControlBox1";
-            this.siticoneControlBox1.Size = new System.Drawing.Size(60, 60);
-            this.siticoneControlBox1.TabIndex = 67;
+            this.label1.Size = new System.Drawing.Size(342, 38);
+            this.label1.TabIndex = 71;
+            this.label1.Text = "LẬP PHIẾU MƯỢN SÁCH";
             // 
             // siticoneDragControl1
             // 
             this.siticoneDragControl1.DockIndicatorTransparencyValue = 0.6D;
-            this.siticoneDragControl1.TargetControl = this;
+            this.siticoneDragControl1.TargetControl = this.topPanel;
             this.siticoneDragControl1.UseTransparentDrag = true;
             // 
             // ErrorDia
@@ -437,18 +438,18 @@ namespace GUI
             // 
             // siticonePictureBox1
             // 
-            this.siticonePictureBox1.Image = global::GUI.Properties.Resources.Logo_Trường_Đại_học_Sư_phạm_Thành_phố_Hồ_Chí_Minh3;
+            this.siticonePictureBox1.Image = global::GUI.Properties.Resources.Logo_Trường_Đại_học_Sư_phạm_Thành_phố_Hồ_Chí_Minh7;
             this.siticonePictureBox1.ImageRotate = 0F;
-            this.siticonePictureBox1.Location = new System.Drawing.Point(12, 4);
+            this.siticonePictureBox1.Location = new System.Drawing.Point(18, 10);
             this.siticonePictureBox1.Name = "siticonePictureBox1";
-            this.siticonePictureBox1.Size = new System.Drawing.Size(178, 63);
+            this.siticonePictureBox1.Size = new System.Drawing.Size(52, 50);
             this.siticonePictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.siticonePictureBox1.TabIndex = 74;
             this.siticonePictureBox1.TabStop = false;
             // 
             // topPanel
             // 
-            this.topPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
+            this.topPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(10)))), ((int)(((byte)(36)))), ((int)(((byte)(82)))));
             this.topPanel.Controls.Add(this.siticonePictureBox1);
             this.topPanel.Controls.Add(this.label4);
             this.topPanel.Controls.Add(this.siticoneControlBox2);
@@ -456,17 +457,17 @@ namespace GUI
             this.topPanel.Dock = System.Windows.Forms.DockStyle.Top;
             this.topPanel.Location = new System.Drawing.Point(0, 0);
             this.topPanel.Name = "topPanel";
-            this.topPanel.Size = new System.Drawing.Size(1144, 79);
+            this.topPanel.Size = new System.Drawing.Size(960, 70);
             this.topPanel.TabIndex = 74;
             // 
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Bahnschrift SemiCondensed", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.Color.White;
-            this.label4.Location = new System.Drawing.Point(183, 16);
+            this.label4.Location = new System.Drawing.Point(78, 19);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(252, 45);
+            this.label4.Size = new System.Drawing.Size(201, 31);
             this.label4.TabIndex = 73;
             this.label4.Text = "HCMUE LIBRARY";
             // 
@@ -474,11 +475,11 @@ namespace GUI
             // 
             this.siticoneControlBox2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.siticoneControlBox2.FillColor = System.Drawing.Color.Transparent;
-            this.siticoneControlBox2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(74)))), ((int)(((byte)(182)))));
+            this.siticoneControlBox2.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(239)))), ((int)(((byte)(68)))), ((int)(((byte)(68)))));
             this.siticoneControlBox2.IconColor = System.Drawing.Color.White;
-            this.siticoneControlBox2.Location = new System.Drawing.Point(1066, 4);
+            this.siticoneControlBox2.Location = new System.Drawing.Point(906, 16);
             this.siticoneControlBox2.Name = "siticoneControlBox2";
-            this.siticoneControlBox2.Size = new System.Drawing.Size(57, 45);
+            this.siticoneControlBox2.Size = new System.Drawing.Size(38, 32);
             this.siticoneControlBox2.TabIndex = 72;
             this.siticoneControlBox2.Click += new System.EventHandler(this.siticoneControlBox2_Click);
             // 
@@ -487,21 +488,21 @@ namespace GUI
             this.siticoneControlBox3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.siticoneControlBox3.ControlBoxType = Siticone.Desktop.UI.WinForms.Enums.ControlBoxType.MinimizeBox;
             this.siticoneControlBox3.FillColor = System.Drawing.Color.Transparent;
-            this.siticoneControlBox3.ForeColor = System.Drawing.Color.White;
+            this.siticoneControlBox3.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(52)))), ((int)(((byte)(114)))));
             this.siticoneControlBox3.IconColor = System.Drawing.Color.White;
-            this.siticoneControlBox3.Location = new System.Drawing.Point(1005, 4);
+            this.siticoneControlBox3.Location = new System.Drawing.Point(862, 16);
             this.siticoneControlBox3.Name = "siticoneControlBox3";
-            this.siticoneControlBox3.Size = new System.Drawing.Size(55, 45);
+            this.siticoneControlBox3.Size = new System.Drawing.Size(38, 32);
             this.siticoneControlBox3.TabIndex = 71;
             // 
             // fPhieuMuonSach
             // 
+            this.AcceptButton = this.butSave;
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(42)))), ((int)(((byte)(75)))), ((int)(((byte)(141)))));
-            this.ClientSize = new System.Drawing.Size(1144, 926);
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
+            this.ClientSize = new System.Drawing.Size(960, 700);
             this.Controls.Add(this.topPanel);
-            this.Controls.Add(this.siticoneControlBox1);
             this.Controls.Add(this.siticonePanel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
@@ -524,7 +525,6 @@ namespace GUI
         private Siticone.Desktop.UI.WinForms.SiticonePanel siticonePanel1;
         private Label label1;
         private Siticone.Desktop.UI.WinForms.SiticoneButton butSave;
-        private Siticone.Desktop.UI.WinForms.SiticoneControlBox siticoneControlBox1;
         private System.Drawing.Printing.PrintDocument printDocument1;
         private Label label13;
         private Label label10;
